@@ -1,80 +1,104 @@
 {
-  "updated_at": "2026-11-29T13:57:30.437367+00:00",
+  "updated_at": "2026-11-29T22:28:44.146676+00:00",
   "sport": [
     {
-      "title": "MotoGP in Valencia – Marquez fährt bei Abschiedsrennen auf Rang 2 – Fernandez siegt",
-      "link": "https://www.srf.ch/sport/motorsport/motorrad/motogp-in-valencia-marquez-faehrt-bei-abschiedsrennen-auf-rang-2-fernandez-siegt",
-      "published": "Sun, 29 Nov 2026 14:43:40 +0100",
+      "title": "Frauen-Slalom in Killington – Rast wiederholt Sieg von 2024 – Shiffrin macht die 100 voll",
+      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-killington-rast-wiederholt-sieg-von-2024-shiffrin-macht-die-100-voll",
+      "published": "Sun, 29 Nov 2026 21:05:26 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "GP Katar: Qualifying – Silberne Startreihe: Russell schlägt den Weltmeister",
-      "link": "https://www.srf.ch/sport/motorsport/formel-1/gp-katar-qualifying-silberne-startreihe-russell-schlaegt-den-weltmeister",
-      "published": "Sat, 28 Nov 2026 20:06:13 +0100",
+      "title": "Riesenslalom Copper Mountain – Pinheiro Braathen dominiert weiter – Schweizer Podestserie reisst",
+      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-copper-mountain-pinheiro-braathen-dominiert-weiter-schweizer-podestserie-reisst",
+      "published": "Sun, 29 Nov 2026 22:13:33 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Emotionaler Abschied – Lustrinelli-Aus bei Union: «Es sind Tränen geflossen»",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/emotionaler-abschied-lustrinelli-aus-bei-union-es-sind-traenen-geflossen",
-      "published": "Sun, 29 Nov 2026 14:36:45 +0100",
+      "title": "15. Runde der Super League – Immer wieder Essende: YB bindet Sion zurück",
+      "link": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck",
+      "published": "Sun, 29 Nov 2026 18:32:19 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Nach Niederlage gegen Mainz – Lustrinelli muss bei Union Berlin gehen",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/nach-niederlage-gegen-mainz-lustrinelli-muss-bei-union-berlin-gehen",
-      "published": "Sat, 28 Nov 2026 22:53:24 +0100",
+      "title": "Spätes 2:0 gegen St. Gallen – Maier erst Torschütze, dann im Lattenglück: Heimsieg für Thun",
+      "link": "https://www.srf.ch/sport/fussball/super-league/spaetes-2-0-gegen-st-gallen-maier-erst-torschuetze-dann-im-lattenglueck-heimsieg-fuer-thun",
+      "published": "Sun, 29 Nov 2026 18:38:46 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Biathlon-Sprint in Kontiolahti – Schweizer bleiben diskret – Perrot holt den Sieg",
-      "link": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-sprint-in-kontiolahti-schweizer-bleiben-diskret-perrot-holt-den-sieg",
-      "published": "Sun, 29 Nov 2026 14:14:10 +0100",
+      "title": "FCL nach Rot früh dezimiert – Lugano kontert naive Luzerner aus – und spielt doch nur remis",
+      "link": "https://www.srf.ch/sport/fussball/super-league/fcl-nach-rot-frueh-dezimiert-lugano-kontert-naive-luzerner-aus-und-spielt-doch-nur-remis",
+      "published": "Sun, 29 Nov 2026 16:13:55 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Langlauf-Weltcup in Kuusamo – Kläbo egalisiert Björgen-Rekord – Weber läuft in Top 20",
-      "link": "https://www.srf.ch/sport/mehr-sport/langlauf/langlauf-weltcup-in-kuusamo-klaebo-egalisiert-bjoergen-rekord-weber-laeuft-in-top-20",
-      "published": "Sun, 29 Nov 2026 12:56:06 +0100",
+      "title": "Berlin-Söldnerin vor Playoffs – Mit neuem Selbstvertrauen hofft Kamber auf das dritte Tor",
+      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/berlin-soeldnerin-vor-playoffs-mit-neuem-selbstvertrauen-hofft-kamber-auf-das-dritte-tor",
+      "published": "Sun, 29 Nov 2026 20:28:47 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Emotionaler Abschied – Lustrinelli-Aus bei Union: «Es sind Tränen geflossen»",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/emotionaler-abschied-lustrinelli-aus-bei-union-es-sind-traenen-geflossen",
-      "published": "Sun, 29 Nov 2026 14:36:45 +0100",
+      "title": "Bundesliga am Sonntag – Leverkusen dreht Partie in Dortmund – Rieder trifft per Freistoss",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-sonntag-leverkusen-dreht-partie-in-dortmund-rieder-trifft-per-freistoss",
+      "published": "Sun, 29 Nov 2026 21:33:51 +0100",
       "source": "Fussball – News, Analysen & Highlights"
     },
     {
-      "title": "Internationale Fussball-News – Sehnenluxation: Bei den Bayern fällt auch Laimer aus",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-sehnenluxation-bei-den-bayern-faellt-auch-laimer-aus",
-      "published": "Sun, 29 Nov 2026 11:24:14 +0100",
+      "title": "Berlin-Söldnerin vor Playoffs – Mit neuem Selbstvertrauen hofft Kamber auf das dritte Tor",
+      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/berlin-soeldnerin-vor-playoffs-mit-neuem-selbstvertrauen-hofft-kamber-auf-das-dritte-tor",
+      "published": "Sun, 29 Nov 2026 20:28:47 +0100",
       "source": "Fussball – News, Analysen & Highlights"
     },
     {
-      "title": "Nach 1:8-Pleite von Schalke – Muslic übernimmt Verantwortung – rechnet aber mit Spielern ab",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/nach-1-8-pleite-von-schalke-muslic-uebernimmt-verantwortung-rechnet-aber-mit-spielern-ab",
-      "published": "Sun, 29 Nov 2026 10:05:48 +0100",
+      "title": "Fussball aus den Topligen – Barcelona zieht Real davon – Vargas trifft für Sevilla",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/fussball-aus-den-topligen-barcelona-zieht-real-davon-vargas-trifft-fuer-sevilla",
+      "published": "Sun, 29 Nov 2026 19:01:35 +0100",
       "source": "Fussball – News, Analysen & Highlights"
     },
     {
-      "title": "Spitzenspiel am Sonntag – Findet ManCity ausgerechnet gegen Arsenal aus der Mini-Krise?",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/spitzenspiel-am-sonntag-findet-mancity-ausgerechnet-gegen-arsenal-aus-der-mini-krise",
-      "published": "Sun, 29 Nov 2026 09:01:50 +0100",
+      "title": "Spätes 2:0 gegen St. Gallen – Maier erst Torschütze, dann im Lattenglück: Heimsieg für Thun",
+      "link": "https://www.srf.ch/sport/fussball/super-league/spaetes-2-0-gegen-st-gallen-maier-erst-torschuetze-dann-im-lattenglueck-heimsieg-fuer-thun",
+      "published": "Sun, 29 Nov 2026 18:38:46 +0100",
       "source": "Fussball – News, Analysen & Highlights"
     },
     {
-      "title": "1:0-Sieg im Final – Palmeiras gewinnt die Copa Libertadores",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/1-0-sieg-im-final-palmeiras-gewinnt-die-copa-libertadores",
-      "published": "Sat, 28 Nov 2026 23:34:07 +0100",
+      "title": "15. Runde der Super League – Immer wieder Essende: YB bindet Sion zurück",
+      "link": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck",
+      "published": "Sun, 29 Nov 2026 18:32:19 +0100",
       "source": "Fussball – News, Analysen & Highlights"
     },
     {
-      "title": "Nach Niederlage gegen Mainz – Lustrinelli muss bei Union Berlin gehen",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/nach-niederlage-gegen-mainz-lustrinelli-muss-bei-union-berlin-gehen",
-      "published": "Sat, 28 Nov 2026 22:53:24 +0100",
+      "title": "Nächster Überraschungsmeister – Am letzten Spieltag: Sirius feiert in Schweden ersten Titel",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/naechster-ueberraschungsmeister-am-letzten-spieltag-sirius-feiert-in-schweden-ersten-titel",
+      "published": "Sun, 29 Nov 2026 17:38:42 +0100",
       "source": "Fussball – News, Analysen & Highlights"
     }
   ],
   "gaming": [
+    {
+      "title": "25 Prozent Rabatt bis 30.11.: Der Merch-Shop zu PC Games mit Shirts, Tassen und mehr",
+      "link": "https://www.pcgames.de/PC-Games-Brands-19921/Specials/Merch-Shop-PC-Games-Spreadshirt-1493892/",
+      "published": "Sun, 29 Nov 2026 21:42:00 +0100",
+      "source": "PCGames: Wissen, was gespielt wird!"
+    },
+    {
+      "title": "Auch ohne PS5 Pro: No Man's Sky bekommt ein ordentliches Grafik-Upgrade dank Sony",
+      "link": "https://www.pcgames.de/No-Mans-Sky-Spiel-16108/News/PlayStation-5-Performance-Update-1561402/",
+      "published": "Sun, 29 Nov 2026 18:00:00 +0100",
+      "source": "PCGames: Wissen, was gespielt wird!"
+    },
+    {
+      "title": "Star Wars trifft Uncharted: Dieses ambitionierte Open-World-Spiel hat EA eingestampft",
+      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Star-Wars-Orca-Leak-Eingestelltes-Open-World-Spiel-1561401/",
+      "published": "Sun, 29 Nov 2026 16:00:00 +0100",
+      "source": "PCGames: Wissen, was gespielt wird!"
+    },
+    {
+      "title": "Cyberpunk 2077 hat sich geniales Feature von Persona 5 abgeschaut, das auch GTA 6 nutzt",
+      "link": "https://www.pcgames.de/Cyberpunk-2077-Spiel-20697/News/Features-Persona-5-Inspiration-1561399/",
+      "published": "Sun, 29 Nov 2026 15:00:00 +0100",
+      "source": "PCGames: Wissen, was gespielt wird!"
+    },
     {
       "title": "Alien: Isolation 2: Xenomorph bleibt unsterblich, Wetter beeinflusst die Jagd",
       "link": "https://www.pcgames.de/Alien-Isolation-2-Spiel-78743/News/xenomorph-unsterblich-wetter-1561395/",
@@ -85,30 +109,6 @@
       "title": "Trotz GTA 6: Zwei Entwickler landen mit ihrem Retro-RPG einen riesigen Überraschungshit",
       "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Queens-Gambit-Retro-RPG-Verkaufszahlen-Erfolg-1561398/",
       "published": "Sun, 29 Nov 2026 14:00:00 +0100",
-      "source": "PCGames: Wissen, was gespielt wird!"
-    },
-    {
-      "title": "MindsEye: Entwickler ziehen wegen mutmaßlicher Sabotage ihres Spiels vor Gericht",
-      "link": "https://www.pcgames.de/Mindseye-Spiel-74228/News/entwickler-sabotage-klage-youtuber-1561391/",
-      "published": "Sun, 29 Nov 2026 13:30:00 +0100",
-      "source": "PCGames: Wissen, was gespielt wird!"
-    },
-    {
-      "title": "Marvel’s Iron Man: Gleich mehrere Hinweise machen Fans nach vier Jahren Wartezeit Hoffnung",
-      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Marvel-Iron-Man-Spiel-Game-Awards-Enthuellung-1561397/",
-      "published": "Sun, 29 Nov 2026 13:00:00 +0100",
-      "source": "PCGames: Wissen, was gespielt wird!"
-    },
-    {
-      "title": "Assassin’s Creed auf Netflix: Regisseur weiß, auf welche Action die Spieler nicht verzichten wollen",
-      "link": "https://www.pcgames.de/Netflix-Firma-259629/News/assassins-creed-serie-dreharbeiten-1561390/",
-      "published": "Sun, 29 Nov 2026 12:30:00 +0100",
-      "source": "PCGames: Wissen, was gespielt wird!"
-    },
-    {
-      "title": "Nintendo in den 1990ern: Endlich ein Spiel für Erwachsenen – legendärer Entwickler öffnet sein Archiv",
-      "link": "https://www.pcgames.de/Nintendo-Switch-2-Konsolen-280469/News/rare-klassiker-n64-1561393/",
-      "published": "Sun, 29 Nov 2026 12:15:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
