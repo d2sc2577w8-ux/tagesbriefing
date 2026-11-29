@@ -1,28 +1,22 @@
 {
-  "updated_at": "2026-11-28T22:22:45.230921+00:00",
+  "updated_at": "2026-11-29T13:57:30.437367+00:00",
   "sport": [
     {
-      "title": "FCB weiter in der Krise – Muci schiesst GC in der Nachspielzeit zum Sieg über Basel",
-      "link": "https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel",
-      "published": "Sat, 28 Nov 2026 20:22:26 +0100",
+      "title": "MotoGP in Valencia – Marquez fährt bei Abschiedsrennen auf Rang 2 – Fernandez siegt",
+      "link": "https://www.srf.ch/sport/motorsport/motorrad/motogp-in-valencia-marquez-faehrt-bei-abschiedsrennen-auf-rang-2-fernandez-siegt",
+      "published": "Sun, 29 Nov 2026 14:43:40 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Nach der nächsten Niederlage – Shaqiri: «Komme nicht ins Training, um auf der Bank zu sitzen»",
-      "link": "https://www.srf.ch/sport/fussball/super-league/nach-der-naechsten-niederlage-shaqiri-komme-nicht-ins-training-um-auf-der-bank-zu-sitzen",
-      "published": "Sat, 28 Nov 2026 21:22:13 +0100",
+      "title": "GP Katar: Qualifying – Silberne Startreihe: Russell schlägt den Weltmeister",
+      "link": "https://www.srf.ch/sport/motorsport/formel-1/gp-katar-qualifying-silberne-startreihe-russell-schlaegt-den-weltmeister",
+      "published": "Sat, 28 Nov 2026 20:06:13 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "2:2 im Rheinpark – Der FCZ wahrt in Vaduz seine lange Ungeschlagenheit",
-      "link": "https://www.srf.ch/sport/fussball/super-league/2-2-im-rheinpark-der-fcz-wahrt-in-vaduz-seine-lange-ungeschlagenheit",
-      "published": "Sat, 28 Nov 2026 22:38:40 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "15. Runde der Super League – Zähes Léman-Derby endet torlos",
-      "link": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-zaehes-leman-derby-endet-torlos",
-      "published": "Sat, 28 Nov 2026 22:38:04 +0100",
+      "title": "Emotionaler Abschied – Lustrinelli-Aus bei Union: «Es sind Tränen geflossen»",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/emotionaler-abschied-lustrinelli-aus-bei-union-es-sind-traenen-geflossen",
+      "published": "Sun, 29 Nov 2026 14:36:45 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
@@ -32,83 +26,89 @@
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Bundesliga am Samstag – Mainz schlägt Union sehr spät – Jaquez mit Torpremiere",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-samstag-mainz-schlaegt-union-sehr-spaet-jaquez-mit-torpremiere",
-      "published": "Sat, 28 Nov 2026 22:47:15 +0100",
+      "title": "Biathlon-Sprint in Kontiolahti – Schweizer bleiben diskret – Perrot holt den Sieg",
+      "link": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-sprint-in-kontiolahti-schweizer-bleiben-diskret-perrot-holt-den-sieg",
+      "published": "Sun, 29 Nov 2026 14:14:10 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Langlauf-Weltcup in Kuusamo – Kläbo egalisiert Björgen-Rekord – Weber läuft in Top 20",
+      "link": "https://www.srf.ch/sport/mehr-sport/langlauf/langlauf-weltcup-in-kuusamo-klaebo-egalisiert-bjoergen-rekord-weber-laeuft-in-top-20",
+      "published": "Sun, 29 Nov 2026 12:56:06 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Emotionaler Abschied – Lustrinelli-Aus bei Union: «Es sind Tränen geflossen»",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/emotionaler-abschied-lustrinelli-aus-bei-union-es-sind-traenen-geflossen",
+      "published": "Sun, 29 Nov 2026 14:36:45 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Internationale Fussball-News – Sehnenluxation: Bei den Bayern fällt auch Laimer aus",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-sehnenluxation-bei-den-bayern-faellt-auch-laimer-aus",
+      "published": "Sun, 29 Nov 2026 11:24:14 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Nach 1:8-Pleite von Schalke – Muslic übernimmt Verantwortung – rechnet aber mit Spielern ab",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/nach-1-8-pleite-von-schalke-muslic-uebernimmt-verantwortung-rechnet-aber-mit-spielern-ab",
+      "published": "Sun, 29 Nov 2026 10:05:48 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Spitzenspiel am Sonntag – Findet ManCity ausgerechnet gegen Arsenal aus der Mini-Krise?",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/spitzenspiel-am-sonntag-findet-mancity-ausgerechnet-gegen-arsenal-aus-der-mini-krise",
+      "published": "Sun, 29 Nov 2026 09:01:50 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "1:0-Sieg im Final – Palmeiras gewinnt die Copa Libertadores",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/1-0-sieg-im-final-palmeiras-gewinnt-die-copa-libertadores",
+      "published": "Sat, 28 Nov 2026 23:34:07 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
       "title": "Nach Niederlage gegen Mainz – Lustrinelli muss bei Union Berlin gehen",
       "link": "https://www.srf.ch/sport/fussball/internationale-ligen/nach-niederlage-gegen-mainz-lustrinelli-muss-bei-union-berlin-gehen",
       "published": "Sat, 28 Nov 2026 22:53:24 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "15. Runde der Super League – Zähes Léman-Derby endet torlos",
-      "link": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-zaehes-leman-derby-endet-torlos",
-      "published": "Sat, 28 Nov 2026 22:38:04 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Nach der nächsten Niederlage – Shaqiri: «Komme nicht ins Training, um auf der Bank zu sitzen»",
-      "link": "https://www.srf.ch/sport/fussball/super-league/nach-der-naechsten-niederlage-shaqiri-komme-nicht-ins-training-um-auf-der-bank-zu-sitzen",
-      "published": "Sat, 28 Nov 2026 21:22:13 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "FCB weiter in der Krise – Muci schiesst GC in der Nachspielzeit zum Sieg über Basel",
-      "link": "https://www.srf.ch/sport/fussball/super-league/fcb-weiter-in-der-krise-muci-schiesst-gc-in-der-nachspielzeit-zum-sieg-ueber-basel",
-      "published": "Sat, 28 Nov 2026 20:22:26 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "2:2 im Rheinpark – Der FCZ wahrt in Vaduz seine lange Ungeschlagenheit",
-      "link": "https://www.srf.ch/sport/fussball/super-league/2-2-im-rheinpark-der-fcz-wahrt-in-vaduz-seine-lange-ungeschlagenheit",
-      "published": "Sat, 28 Nov 2026 22:38:40 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Fussball aus den Topligen – ManUnited geht gegen Brentford unter – Real verliert",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/fussball-aus-den-topligen-manunited-geht-gegen-brentford-unter-real-verliert",
-      "published": "Sat, 28 Nov 2026 23:04:10 +0100",
       "source": "Fussball – News, Analysen & Highlights"
     }
   ],
   "gaming": [
     {
-      "title": "Spieleentwickler werden? Nach 21 Jahren warnt ein Call-of-Duty-Veteran vor der heutigen Branche",
-      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Spieleentwickler-Werden-COD-Veteran-Warnt-1561369/",
-      "published": "Sat, 28 Nov 2026 18:30:00 +0100",
+      "title": "Alien: Isolation 2: Xenomorph bleibt unsterblich, Wetter beeinflusst die Jagd",
+      "link": "https://www.pcgames.de/Alien-Isolation-2-Spiel-78743/News/xenomorph-unsterblich-wetter-1561395/",
+      "published": "Sun, 29 Nov 2026 14:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Subnautica 2: Exakte Startzeit für das gigantische Tar-Trek-Update und frisches Gameplay (Update)",
-      "link": "https://www.pcgames.de/Subnautica-2-Spiel-75276/News/Tar-Trek-Update-Release-Video-1561254/",
-      "published": "Sat, 28 Nov 2026 18:05:00 +0100",
+      "title": "Trotz GTA 6: Zwei Entwickler landen mit ihrem Retro-RPG einen riesigen Überraschungshit",
+      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Queens-Gambit-Retro-RPG-Verkaufszahlen-Erfolg-1561398/",
+      "published": "Sun, 29 Nov 2026 14:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Razer Tartarus V2 Pro im Test: 219 Euro für eine halbe Tastatur – der Traum eines jeden WoW-Spielers?",
-      "link": "https://www.pcgames.de/Razer-Firma-98280/Tests/Tartarus-V2-Pro-1561175/",
-      "published": "Sat, 28 Nov 2026 18:00:00 +0100",
+      "title": "MindsEye: Entwickler ziehen wegen mutmaßlicher Sabotage ihres Spiels vor Gericht",
+      "link": "https://www.pcgames.de/Mindseye-Spiel-74228/News/entwickler-sabotage-klage-youtuber-1561391/",
+      "published": "Sun, 29 Nov 2026 13:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Simpsons Hit & Run: Platzt das erhoffte Remake des GTA-Konkurrenten noch vor der Enthüllung?",
-      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Simpsons-Hit-And-Run-Remake-Eingestellt-1561368/",
-      "published": "Sat, 28 Nov 2026 16:30:00 +0100",
+      "title": "Marvel’s Iron Man: Gleich mehrere Hinweise machen Fans nach vier Jahren Wartezeit Hoffnung",
+      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Marvel-Iron-Man-Spiel-Game-Awards-Enthuellung-1561397/",
+      "published": "Sun, 29 Nov 2026 13:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Wie dreist ist EA bitte? Erst BioWare schließen, dann Fans mit neuem Merch abkassieren",
-      "link": "https://www.pcgames.de/Bioware-Firma-15280/News/EA-Schliessungen-Merch-Dragon-Age-Mass-Effect-1561367/",
-      "published": "Sat, 28 Nov 2026 16:00:00 +0100",
+      "title": "Assassin’s Creed auf Netflix: Regisseur weiß, auf welche Action die Spieler nicht verzichten wollen",
+      "link": "https://www.pcgames.de/Netflix-Firma-259629/News/assassins-creed-serie-dreharbeiten-1561390/",
+      "published": "Sun, 29 Nov 2026 12:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Call-of-Duty-Film: Regisseur deutet an, welchen Fan-Liebling ihr wiedersehen werdet",
-      "link": "https://www.pcgames.de/Call-of-Duty-Kinofilm-Film-281620/News/Figuren-Casting-aus-den-Spielen-im-Film-1561365/",
-      "published": "Sat, 28 Nov 2026 15:30:00 +0100",
+      "title": "Nintendo in den 1990ern: Endlich ein Spiel für Erwachsenen – legendärer Entwickler öffnet sein Archiv",
+      "link": "https://www.pcgames.de/Nintendo-Switch-2-Konsolen-280469/News/rare-klassiker-n64-1561393/",
+      "published": "Sun, 29 Nov 2026 12:15:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
