@@ -1,84 +1,60 @@
 {
-  "updated_at": "2026-11-29T22:28:41.570582+00:00",
+  "updated_at": "2026-11-30T16:35:00.098871+00:00",
   "politik": [
     {
-      "title": "Ja zum Kriegsmaterialgesetz – Deutscher Botschafter: «Dies löst das Grundproblem nicht»",
-      "link": "https://www.srf.ch/news/ja-zum-kriegsmaterialgesetz-deutscher-botschafter-dies-loest-das-grundproblem-nicht",
-      "published": "Sun, 29 Nov 2026 19:37:04 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Besuch in Schokoladenfabrik – Warum Ostern in der Schokoladenfabrik schon im Advent beginnt",
-      "link": "https://www.srf.ch/news/schweiz/besuch-in-schokoladenfabrik-warum-ostern-in-der-schokoladenfabrik-schon-im-advent-beginnt",
-      "published": "Sun, 29 Nov 2026 19:32:15 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Elefantenrunde – Ausgeknallt beim Feuerwerk – bei Rente und Waffen kracht’s weiter",
-      "link": "https://www.srf.ch/news/schweiz/elefantenrunde-ausgeknallt-beim-feuerwerk-bei-rente-und-waffen-kracht-s-weiter",
-      "published": "Sun, 29 Nov 2026 18:44:45 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Erste Schwarze Anwältin – Wie Brigitte Lembwadio neue Vorbilder für junge Frauen schafft",
-      "link": "https://www.srf.ch/news/dialog/erste-schwarze-anwaeltin-wie-brigitte-lembwadio-neue-vorbilder-fuer-junge-frauen-schafft",
-      "published": "Sun, 29 Nov 2026 18:03:30 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Wahl in Spanien: Umfragen deuten auf Sieg der Opposition hin",
-      "link": "https://www.tagesschau.de/ausland/europa/spanien-wahl-150.html",
-      "published": "Sun, 29 Nov 2026 21:29:30 +0100",
+      "title": "Nvidia und der KI-Boom: Wie riskant sind die Kreislaufgeschäfte?",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/ki-boom-kreislaufgeschaefte-risiken-nvidia-100.html",
+      "published": "Mon, 30 Nov 2026 17:18:03 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html",
-      "published": "Sun, 29 Nov 2026 19:44:09 +0100",
+      "title": "\"Libyen-Affäre\": Haftstrafe gegen Frankreichs Ex-Präsident Sarkozy bestätigt",
+      "link": "https://www.tagesschau.de/ausland/europa/frankreich-korruption-prozess-sarkozy-100.html",
+      "published": "Mon, 30 Nov 2026 16:23:13 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Schweizer stimmen für Lockerung der Waffenexporte",
-      "link": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html",
-      "published": "Sun, 29 Nov 2026 19:19:36 +0100",
+      "title": "Schweden: Kristersson wird wieder Ministerpräsident",
+      "link": "https://www.tagesschau.de/ausland/europa/schweden-ministerpraesident-kristersson-102.html",
+      "published": "Mon, 30 Nov 2026 15:59:06 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Schuster bleibt Präsident des Zentralrats der Juden",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/schuster-zentralrat-juden-100.html",
-      "published": "Sun, 29 Nov 2026 17:56:34 +0100",
+      "title": "Mit Motivation zu guten Leistungen",
+      "link": "https://www.tagesschau.de/inland/gesellschaft/lehrkraefte-preis-schule-motivation-100.html",
+      "published": "Mon, 30 Nov 2026 15:55:31 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
     {
+      "title": "Anthropic bremst eigenes KI-Training um mindestens sechs Wochen und fordert Tempolimit per Gesetz",
+      "link": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/",
+      "published": "Mon, 30 Nov 2026 14:18:18 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Quick Docs, Sheets und Slides: AWS startet Büro-Anwendungen für KI-Agenten",
+      "link": "https://the-decoder.de/quick-docs-sheets-und-slides-aws-startet-buero-anwendungen-fuer-ki-agenten/",
+      "published": "Mon, 30 Nov 2026 13:39:13 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Wenn die Prüfsoftware irrt: Ausgezeichneter Autor musste nach KI-Verdacht seine Unschuld beweisen",
+      "link": "https://the-decoder.de/wenn-die-pruefsoftware-irrt-ausgezeichneter-autor-musste-nach-ki-verdacht-seine-unschuld-beweisen/",
+      "published": "Mon, 30 Nov 2026 12:18:14 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Amazon will eigene KI-Chips direkt an andere Unternehmen verkaufen",
+      "link": "https://the-decoder.de/amazon-will-eigene-ki-chips-direkt-an-andere-unternehmen-verkaufen/",
+      "published": "Mon, 30 Nov 2026 10:01:35 +0000",
+      "source": "The Decoder"
+    },
+    {
       "title": "Kryptografie-Experten von Stanford, MIT und Johns Hopkins bereiten gemeinsames Statement vor",
       "link": "https://the-decoder.de/kryptografie-experten-von-stanford-mit-und-johns-hopkins-bereiten-gemeinsames-statement-vor/",
       "published": "Sun, 29 Nov 2026 19:01:31 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Philosoph Thomas Nagel hält mögliches KI-Bewusstsein für \"einfach lächerlich\"",
-      "link": "https://the-decoder.de/philosoph-thomas-nagel-haelt-moegliches-ki-bewusstsein-fuer-einfach-laecherlich/",
-      "published": "Sun, 29 Nov 2026 12:55:22 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Anthropic widerspricht Sabotage-Vorwürfen gegen Claude bei KI-Programmieraufgaben",
-      "link": "https://the-decoder.de/anthropic-widerspricht-sabotage-vorwuerfen-gegen-claude-bei-ki-programmieraufgaben/",
-      "published": "Sun, 29 Nov 2026 12:01:38 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Black Friday war laut Stripe-Daten der bisher geschäftigste Tag für KI-Shopping-Agenten",
-      "link": "https://the-decoder.de/black-friday-war-laut-stripe-daten-der-bisher-geschaeftigste-tag-fuer-ki-shopping-agenten/",
-      "published": "Sun, 29 Nov 2026 10:50:57 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "OpenAIs GPT-6.2 Astra findet in 22 Minuten, was ein Historiker jahrelang vergeblich suchte",
-      "link": "https://the-decoder.de/openais-gpt-6-2-astra-findet-in-22-minuten-was-ein-historiker-jahrelang-vergeblich-suchte/",
-      "published": "Sun, 29 Nov 2026 10:00:12 +0000",
       "source": "The Decoder"
     }
   ]

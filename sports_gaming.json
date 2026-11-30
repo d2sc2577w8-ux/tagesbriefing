@@ -1,114 +1,41 @@
 {
-  "updated_at": "2026-11-29T22:28:44.146676+00:00",
-  "sport": [
-    {
-      "title": "Frauen-Slalom in Killington – Rast wiederholt Sieg von 2024 – Shiffrin macht die 100 voll",
-      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-killington-rast-wiederholt-sieg-von-2024-shiffrin-macht-die-100-voll",
-      "published": "Sun, 29 Nov 2026 21:05:26 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Riesenslalom Copper Mountain – Pinheiro Braathen dominiert weiter – Schweizer Podestserie reisst",
-      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-copper-mountain-pinheiro-braathen-dominiert-weiter-schweizer-podestserie-reisst",
-      "published": "Sun, 29 Nov 2026 22:13:33 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "15. Runde der Super League – Immer wieder Essende: YB bindet Sion zurück",
-      "link": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck",
-      "published": "Sun, 29 Nov 2026 18:32:19 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Spätes 2:0 gegen St. Gallen – Maier erst Torschütze, dann im Lattenglück: Heimsieg für Thun",
-      "link": "https://www.srf.ch/sport/fussball/super-league/spaetes-2-0-gegen-st-gallen-maier-erst-torschuetze-dann-im-lattenglueck-heimsieg-fuer-thun",
-      "published": "Sun, 29 Nov 2026 18:38:46 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "FCL nach Rot früh dezimiert – Lugano kontert naive Luzerner aus – und spielt doch nur remis",
-      "link": "https://www.srf.ch/sport/fussball/super-league/fcl-nach-rot-frueh-dezimiert-lugano-kontert-naive-luzerner-aus-und-spielt-doch-nur-remis",
-      "published": "Sun, 29 Nov 2026 16:13:55 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Berlin-Söldnerin vor Playoffs – Mit neuem Selbstvertrauen hofft Kamber auf das dritte Tor",
-      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/berlin-soeldnerin-vor-playoffs-mit-neuem-selbstvertrauen-hofft-kamber-auf-das-dritte-tor",
-      "published": "Sun, 29 Nov 2026 20:28:47 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Bundesliga am Sonntag – Leverkusen dreht Partie in Dortmund – Rieder trifft per Freistoss",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-am-sonntag-leverkusen-dreht-partie-in-dortmund-rieder-trifft-per-freistoss",
-      "published": "Sun, 29 Nov 2026 21:33:51 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Berlin-Söldnerin vor Playoffs – Mit neuem Selbstvertrauen hofft Kamber auf das dritte Tor",
-      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/berlin-soeldnerin-vor-playoffs-mit-neuem-selbstvertrauen-hofft-kamber-auf-das-dritte-tor",
-      "published": "Sun, 29 Nov 2026 20:28:47 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Fussball aus den Topligen – Barcelona zieht Real davon – Vargas trifft für Sevilla",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/fussball-aus-den-topligen-barcelona-zieht-real-davon-vargas-trifft-fuer-sevilla",
-      "published": "Sun, 29 Nov 2026 19:01:35 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Spätes 2:0 gegen St. Gallen – Maier erst Torschütze, dann im Lattenglück: Heimsieg für Thun",
-      "link": "https://www.srf.ch/sport/fussball/super-league/spaetes-2-0-gegen-st-gallen-maier-erst-torschuetze-dann-im-lattenglueck-heimsieg-fuer-thun",
-      "published": "Sun, 29 Nov 2026 18:38:46 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "15. Runde der Super League – Immer wieder Essende: YB bindet Sion zurück",
-      "link": "https://www.srf.ch/sport/fussball/super-league/15-runde-der-super-league-immer-wieder-essende-yb-bindet-sion-zurueck",
-      "published": "Sun, 29 Nov 2026 18:32:19 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Nächster Überraschungsmeister – Am letzten Spieltag: Sirius feiert in Schweden ersten Titel",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/naechster-ueberraschungsmeister-am-letzten-spieltag-sirius-feiert-in-schweden-ersten-titel",
-      "published": "Sun, 29 Nov 2026 17:38:42 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    }
-  ],
+  "updated_at": "2026-11-30T16:35:01.074052+00:00",
+  "sport": [],
   "gaming": [
     {
-      "title": "25 Prozent Rabatt bis 30.11.: Der Merch-Shop zu PC Games mit Shirts, Tassen und mehr",
-      "link": "https://www.pcgames.de/PC-Games-Brands-19921/Specials/Merch-Shop-PC-Games-Spreadshirt-1493892/",
-      "published": "Sun, 29 Nov 2026 21:42:00 +0100",
+      "title": "Der Herr der Ringe: Die Jagd nach Gollum: Erstes Bild, sieht aus wie ein Wikinger – auch der hier kommt nicht in den Büchern vor",
+      "link": "https://www.pcgames.de/Der-Herr-der-Ringe-Brands-136200/News/gollum-Sam-Heughan-outlander-berric-1561507/",
+      "published": "Mon, 30 Nov 2026 17:15:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Auch ohne PS5 Pro: No Man's Sky bekommt ein ordentliches Grafik-Upgrade dank Sony",
-      "link": "https://www.pcgames.de/No-Mans-Sky-Spiel-16108/News/PlayStation-5-Performance-Update-1561402/",
-      "published": "Sun, 29 Nov 2026 18:00:00 +0100",
+      "title": "Dawn of War 4 im Test: Bombastisches Comeback mit technischen Macken",
+      "link": "https://www.pcgames.de/Dawn-of-War-4-Spiel-75354/Tests/Review-Bombastisches-Comeback-mit-Macken-1561046/",
+      "published": "Mon, 30 Nov 2026 17:01:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Star Wars trifft Uncharted: Dieses ambitionierte Open-World-Spiel hat EA eingestampft",
-      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Star-Wars-Orca-Leak-Eingestelltes-Open-World-Spiel-1561401/",
-      "published": "Sun, 29 Nov 2026 16:00:00 +0100",
+      "title": "Das neue Dragon Quest hat über 500 Monster – Am meisten Spaß macht es uns, sie wieder loszuwerden",
+      "link": "https://www.pcgames.de/Dragon-Quest-Monsters-Die-welkende-Welt-Spiel-78884/Specials/pokemon-vergleich-monster-synthese-1561457/",
+      "published": "Mon, 30 Nov 2026 16:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Cyberpunk 2077 hat sich geniales Feature von Persona 5 abgeschaut, das auch GTA 6 nutzt",
-      "link": "https://www.pcgames.de/Cyberpunk-2077-Spiel-20697/News/Features-Persona-5-Inspiration-1561399/",
-      "published": "Sun, 29 Nov 2026 15:00:00 +0100",
+      "title": "MTG: Spieler feiern ihr 2026er-Lieblings-Set – hält 2027 zwei Kracher bereit?",
+      "link": "https://www.pcgames.de/Magic-The-Gathering-Brands-130680/News/MTG-Lieblings-Set-2026-Kracher-fuer-2027-1561464/",
+      "published": "Mon, 30 Nov 2026 15:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Alien: Isolation 2: Xenomorph bleibt unsterblich, Wetter beeinflusst die Jagd",
-      "link": "https://www.pcgames.de/Alien-Isolation-2-Spiel-78743/News/xenomorph-unsterblich-wetter-1561395/",
-      "published": "Sun, 29 Nov 2026 14:30:00 +0100",
+      "title": "GTA 6: Diese versteckten Tastenkombinationen erleichtern den Alltag von Lucia und Jason",
+      "link": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/Geheime-Tastenkombinationen-Grand-Theft-Auto-6-1561472/",
+      "published": "Mon, 30 Nov 2026 14:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Trotz GTA 6: Zwei Entwickler landen mit ihrem Retro-RPG einen riesigen Überraschungshit",
-      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Queens-Gambit-Retro-RPG-Verkaufszahlen-Erfolg-1561398/",
-      "published": "Sun, 29 Nov 2026 14:00:00 +0100",
+      "title": "Fortnite wird eingestellt? Das passiert wirklich am 5. Dezember",
+      "link": "https://www.pcgames.de/Fortnite-Spiel-16272/News/Wird-Fortnite-eingestellt-1561477/",
+      "published": "Mon, 30 Nov 2026 13:45:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
