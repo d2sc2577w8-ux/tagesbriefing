@@ -1,84 +1,84 @@
 {
-  "updated_at": "2026-12-01T23:27:37.915989+00:00",
+  "updated_at": "2026-12-03T04:35:49.545520+00:00",
   "politik": [
     {
-      "title": "Buch-Vernissage – KI und Ethik: So denken interessierte Menschen darüber",
-      "link": "https://www.srf.ch/news/schweiz/buch-vernissage-ki-und-ethik-so-denken-interessierte-menschen-darueber",
-      "published": "Tue, 01 Dec 2026 21:47:17 +0100",
+      "title": "SF DRS-Online-Jubiläum – Vor 30 Jahren: Als das Fernsehen online ging",
+      "link": "https://www.srf.ch/kultur/gesellschaft-religion/sf-drs-online-jubilaeum-vor-30-jahren-als-das-fernsehen-online-ging",
+      "published": "Wed, 02 Dec 2026 21:32:01 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Romanisch unter Druck – Silvaplana setzt auf Deutsch ab dem Kindergarten",
-      "link": "https://www.srf.ch/news/schweiz/romanisch-unter-druck-silvaplana-setzt-auf-deutsch-ab-dem-kindergarten",
-      "published": "Tue, 01 Dec 2026 21:05:40 +0100",
+      "title": "Handgemenge mit Polizisten – Wie schwer wiegen Fehler von Politikern?",
+      "link": "https://www.srf.ch/news/schweiz/handgemenge-mit-polizisten-wie-schwer-wiegen-fehler-von-politikern",
+      "published": "Wed, 02 Dec 2026 20:58:40 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Bilaterale III – «Verzichten wir mit den EU-Verträgen auf ein Stück Demokratie?»",
-      "link": "https://www.srf.ch/news/schweiz/bilaterale-iii-verzichten-wir-mit-den-eu-vertraegen-auf-ein-stueck-demokratie",
-      "published": "Tue, 01 Dec 2026 19:41:50 +0100",
+      "title": "Affäre um die Junge Tat – JSVP-Präsident legt Beweise für Unterwanderung vor",
+      "link": "https://www.srf.ch/news/schweiz/affaere-um-die-junge-tat-jsvp-praesident-legt-beweise-fuer-unterwanderung-vor",
+      "published": "Wed, 02 Dec 2026 20:29:27 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Schweizer Medienmarkt – «Le Temps» expandiert mit KI-Übersetzungen in die Deutschschweiz",
-      "link": "https://www.srf.ch/news/schweiz/schweizer-medienmarkt-le-temps-expandiert-mit-ki-uebersetzungen-in-die-deutschschweiz",
-      "published": "Tue, 01 Dec 2026 17:01:12 +0100",
+      "title": "Entführungsfall Pfäffikon ZH – Staatsverweigerer muss vier Jahre ins Gefängnis",
+      "link": "https://www.srf.ch/news/schweiz/entfuehrungsfall-pfaeffikon-zh-staatsverweigerer-muss-vier-jahre-ins-gefaengnis",
+      "published": "Wed, 02 Dec 2026 17:45:34 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Kleine Händler brauchen in der EU keine Müll-Bevollmächtigten mehr",
-      "link": "https://www.tagesschau.de/wirtschaft/eu-gesetz-verpackungen-abgeschafft-100.html",
-      "published": "Tue, 01 Dec 2026 21:39:04 +0100",
+      "title": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
+      "link": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html",
+      "published": "Thu, 03 Dec 2026 05:01:56 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Viele Tote bei Bootsunglück vor Mauretanien befürchtet",
-      "link": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html",
-      "published": "Tue, 01 Dec 2026 21:25:25 +0100",
+      "title": "US-Kongress treibt Epstein-Aufarbeitung mit Gesetz voran",
+      "link": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html",
+      "published": "Thu, 03 Dec 2026 04:54:50 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Reaktionen auf Ford-Produktionsstopp in Köln: \"Die Entscheidung von Ford ist bitter\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html",
-      "published": "Tue, 01 Dec 2026 21:21:54 +0100",
+      "title": "Israelischer Historiker Moshe Zimmermann ist tot",
+      "link": "https://www.tagesschau.de/ausland/asien/moshe-zimmermann-tot-100.html",
+      "published": "Thu, 03 Dec 2026 04:13:58 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Xi empfängt Kim in Peking: Mit militärischen Ehren für die sozialistische Sache",
-      "link": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html",
-      "published": "Tue, 01 Dec 2026 20:51:15 +0100",
+      "title": "Russlandverbindungen: AfD-Fraktion in Bayern trennt sich von Mitarbeiter",
+      "link": "https://www.tagesschau.de/inland/regional/bayern/afd-bayern-landtag-trennung-mitarbeiter-100.html",
+      "published": "Wed, 02 Dec 2026 22:08:37 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
     {
-      "title": "Mistral veröffentlicht offenes Embedding-Modell für Bild- und Videosuche",
-      "link": "https://the-decoder.de/mistral-veroeffentlicht-offenes-embedding-modell-fuer-bild-und-videosuche/",
-      "published": "Tue, 01 Dec 2026 21:12:55 +0000",
+      "title": "Google bringt mit Gemini 4 Live und Gemini 4 Live Translate neue Echtzeit-Audio-Modelle",
+      "link": "https://the-decoder.de/google-bringt-mit-gemini-4-live-und-gemini-4-live-translate-neue-echtzeit-audio-modelle/",
+      "published": "Wed, 02 Dec 2026 19:09:05 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "Google gibt Website-Betreibern detailliertere Einblick in KI-generierten Suchverkehr",
-      "link": "https://the-decoder.de/google-gibt-website-betreibern-detailliertere-einblick-in-ki-generierten-suchverkehr/",
-      "published": "Tue, 01 Dec 2026 20:17:00 +0000",
+      "title": "Riemann-Beweis: KI löst wohl eines der größten Rätsel der Mathematik – doch wer bekommt die Million?",
+      "link": "https://the-decoder.de/riemann-beweis-ki-loest-wohl-eines-der-groessten-raetsel-der-mathematik-doch-wer-bekommt-die-million/",
+      "published": "Wed, 02 Dec 2026 17:41:15 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "Amazon positioniert neues KI-Modell Ergo als US-Antwort auf Chinas offene Topmodelle",
-      "link": "https://the-decoder.de/amazon-positioniert-neues-ki-modell-ergo-als-us-antwort-auf-chinas-offene-topmodelle/",
-      "published": "Tue, 01 Dec 2026 20:06:41 +0000",
+      "title": "OpenAI öffnet KI-Agenten \"Dots\" für ChatGPT Plus und Pro in Deutschland und EU",
+      "link": "https://the-decoder.de/openai-oeffnet-ki-agenten-dots-fuer-chatgpt-plus-und-pro-in-deutschland-und-eu/",
+      "published": "Wed, 02 Dec 2026 14:30:18 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "AI Security Institute warnt vor gefährlichem KI-Kipppunkt und Premier Burnham drängt auf globale Regeln",
-      "link": "https://the-decoder.de/ai-security-institute-warnt-vor-gefaehrlichem-ki-kipppunkt-und-premier-burnham-draengt-auf-globale-regeln/",
-      "published": "Tue, 01 Dec 2026 18:02:20 +0000",
+      "title": "Erst belächelt, jetzt überholt: US-Hacker George Hotz sagt, \"KI ist jetzt klüger als ich\"",
+      "link": "https://the-decoder.de/erst-belaechelt-jetzt-ueberholt-us-hacker-george-hotz-sagt-ki-ist-jetzt-klueger-als-ich/",
+      "published": "Wed, 02 Dec 2026 14:12:49 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "Googles Suchmaschine könnte zum persönlichen KI-Assistenten werden, der den Alltag regelt",
-      "link": "https://the-decoder.de/googles-suchmaschine-koennte-zum-persoenlichen-ki-assistenten-werden-der-den-alltag-regelt/",
-      "published": "Tue, 01 Dec 2026 17:07:38 +0000",
+      "title": "Neues KI-Modell von Deepmind simuliert Wirkung Tausender Medikamente auf menschliche Zellen",
+      "link": "https://the-decoder.de/neues-ki-modell-von-deepmind-simuliert-wirkung-tausender-medikamente-auf-menschliche-zellen/",
+      "published": "Wed, 02 Dec 2026 12:34:15 +0000",
       "source": "The Decoder"
     }
   ]
