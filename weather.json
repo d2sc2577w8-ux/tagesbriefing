@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-05T13:59:50.679922+00:00",
+  "updated_at": "2026-12-05T22:36:01.794016+00:00",
   "weather": {
     "latitude": 47.376667,
     "longitude": 8.543693,
-    "generationtime_ms": 0.7624626159667969,
+    "generationtime_ms": 1.2712478637695312,
     "utc_offset_seconds": 3600,
     "timezone": "Europe/Zurich",
     "timezone_abbreviation": "GMT+1",
@@ -21,16 +21,16 @@
       "uv_index": ""
     },
     "current": {
-      "time": "2026-12-05T14:45",
+      "time": "2026-12-05T23:30",
       "interval": 900,
-      "temperature_2m": 0.3,
-      "relative_humidity_2m": 87,
-      "wind_speed_10m": 3.8,
+      "temperature_2m": -0.5,
+      "relative_humidity_2m": 89,
+      "wind_speed_10m": 5.7,
       "weather_code": 3,
-      "surface_pressure": 984.0,
-      "visibility": 24800.0,
+      "surface_pressure": 985.3,
+      "visibility": 620.0,
       "precipitation_probability": 0,
-      "uv_index": 0.9
+      "uv_index": 0.0
     },
     "hourly_units": {
       "time": "iso8601",
@@ -223,16 +223,16 @@
         0,
         0,
         0,
+        0,
+        0,
+        0,
+        2,
+        3,
+        3,
+        3,
+        2,
         1,
-        2,
-        3,
-        4,
-        5,
-        5,
-        5,
-        3,
-        2,
-        1
+        0
       ],
       "uv_index": [
         0.0,
@@ -272,7 +272,7 @@
         0.65,
         1.15,
         1.55,
-        1.65,
+        1.6,
         1.4,
         0.95,
         0.4,
@@ -317,12 +317,12 @@
         0.0,
         0.0,
         0.1,
-        0.5,
-        0.8,
-        1.35,
-        1.25,
-        1.15,
-        0.65,
+        0.55,
+        1.05,
+        1.45,
+        1.45,
+        1.1,
+        0.7,
         0.3,
         0.05,
         0.0,
@@ -349,34 +349,34 @@
         "2026-12-08"
       ],
       "temperature_2m_max": [
-        0.5,
-        1.0,
+        0.4,
         1.4,
+        2.3,
         2.0
       ],
       "temperature_2m_min": [
-        -0.9,
-        -1.2,
-        -0.9,
-        -2.3
+        -0.6,
+        -0.8,
+        -1.5,
+        -1.8
       ],
       "weather_code": [
         3,
         3,
-        3,
+        45,
         45
       ],
       "uv_index_max": [
         1.65,
-        1.65,
         1.6,
-        1.35
+        1.6,
+        1.45
       ],
       "precipitation_probability_max": [
         0,
         0,
         0,
-        5
+        3
       ]
     }
   }
