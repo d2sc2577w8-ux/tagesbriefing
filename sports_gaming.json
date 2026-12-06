@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-05T22:36:07.649910+00:00",
+  "updated_at": "2026-12-06T14:10:48.412871+00:00",
   "sport": [
+    {
+      "title": "Schlusstag an der Kurzbahn-WM – Lagen-Staffel senkt Schweizer Rekord und wird Siebte",
+      "link": "https://www.srf.ch/sport/mehr-sport/schwimmen/schlusstag-an-der-kurzbahn-wm-lagen-staffel-senkt-schweizer-rekord-und-wird-siebte",
+      "published": "Sun, 06 Dec 2026 13:25:44 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Biathlon-Staffel in Hochfilzen – Böse Staffel-Schlappe für Schweizer Biathletinnen",
+      "link": "https://www.srf.ch/sport/mehr-sport/biathlon/biathlon-staffel-in-hochfilzen-boese-staffel-schlappe-fuer-schweizer-biathletinnen",
+      "published": "Sun, 06 Dec 2026 12:59:46 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "News aus dem Wintersport – Annen «testet» Anschieberinnen Kambundji und Leuenberger",
+      "link": "https://www.srf.ch/sport/mehr-sport/wintersport/news-aus-dem-wintersport-annen-testet-anschieberinnen-kambundji-und-leuenberger",
+      "published": "Sun, 06 Dec 2026 12:27:13 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Langlauf-Weltcup in Trondheim – 115. Weltcupsieg: Kläbo gewinnt Skiathlon und überflügelt Björgen",
+      "link": "https://www.srf.ch/sport/mehr-sport/langlauf/langlauf-weltcup-in-trondheim-115-weltcupsieg-klaebo-gewinnt-skiathlon-und-ueberfluegelt-bjoergen",
+      "published": "Sun, 06 Dec 2026 13:47:32 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Valencia Marathon – Schlumpf mit Schweizer Rekord und Olympia-Limite",
+      "link": "https://www.srf.ch/sport/leichtathletik/valencia-marathon-schlumpf-mit-schweizer-rekord-und-olympia-limite",
+      "published": "Sun, 06 Dec 2026 11:12:09 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
     {
       "title": "Playoff-Rückspiel WM-Quali – Brasilien-Traum geplatzt: Campbells Kopfball ins Schweizer Herz",
       "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/playoff-rueckspiel-wm-quali-brasilien-traum-geplatzt-campbells-kopfball-ins-schweizer-herz",
@@ -8,34 +38,10 @@
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "WM-Traum geplatzt – Mangelnde Effizienz, verheerende 45 Minuten, extrem grosse Leere",
-      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/wm-traum-geplatzt-mangelnde-effizienz-verheerende-45-minuten-extrem-grosse-leere",
-      "published": "Sat, 05 Dec 2026 19:17:34 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Rating Österreich – Schweiz – Welche Nati-Spielerinnen konnten überzeugen, welche nicht?",
-      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/rating-oesterreich-schweiz-welche-nati-spielerinnen-konnten-ueberzeugen-welche-nicht",
-      "published": "Sat, 05 Dec 2026 18:14:44 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Super-G in Beaver Creek – Odermatt verhindert als Zweiter österreichischen Dreifachsieg",
-      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-beaver-creek-odermatt-verhindert-als-zweiter-oesterreichischen-dreifachsieg",
-      "published": "Sat, 05 Dec 2026 19:32:37 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "News aus dem Skisport – Solberg erleidet im Training Kreuzbandriss",
-      "link": "https://www.srf.ch/sport/ski-alpin/news-aus-dem-skisport-solberg-erleidet-im-training-kreuzbandriss",
-      "published": "Sat, 05 Dec 2026 19:25:10 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "16. Runde der Super League – Steffen vom Unglücksraben zum Helden: Lugano spielt beim FCZ 1:1",
-      "link": "https://www.srf.ch/sport/fussball/super-league/16-runde-der-super-league-steffen-vom-ungluecksraben-zum-helden-lugano-spielt-beim-fcz-1-1",
-      "published": "Sat, 05 Dec 2026 22:35:07 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+      "title": "Presseschau zur Frauen-Nati – «Ein selbstverschuldetes Fiasko» & Navarro im Zentrum der Kritik",
+      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/presseschau-zur-frauen-nati-ein-selbstverschuldetes-fiasko-navarro-im-zentrum-der-kritik",
+      "published": "Sun, 06 Dec 2026 08:42:40 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
       "title": "16. Runde der Super League – Steffen vom Unglücksraben zum Helden: Lugano spielt beim FCZ 1:1",
@@ -66,49 +72,43 @@
       "link": "https://www.srf.ch/sport/fussball/super-league/3-3-remis-in-der-super-league-thun-und-luzern-schenken-sich-nichts-und-teilen-die-punkte",
       "published": "Sat, 05 Dec 2026 20:08:25 +0100",
       "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "WM-Traum geplatzt – Mangelnde Effizienz, verheerende 45 Minuten, extrem grosse Leere",
-      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/wm-traum-geplatzt-mangelnde-effizienz-verheerende-45-minuten-extrem-grosse-leere",
-      "published": "Sat, 05 Dec 2026 19:17:34 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
     }
   ],
   "gaming": [
     {
-      "title": "Starfield wie im Kino: Gratis-Mod knöpft sich eine alte Bethesda-Schwäche vor",
-      "link": "https://www.pcgames.de/Starfield-Spiel-61756/News/Dialoge-wie-im-Kinofilm-dank-Mod-1561906/",
-      "published": "Sat, 05 Dec 2026 17:00:00 +0100",
+      "title": "YouTube will KI-generierter Musik teilweise den Geldhahn zudrehen",
+      "link": "https://www.pcgames.de/YouTube-Thema-163920/News/KI-generierte-Musik-von-Monetarisierung-ausgeschlossen-1561933/",
+      "published": "Sun, 06 Dec 2026 15:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Jetzt wird's gnadenlos: Marvel's Wolverine stellt Spieler vor eine neue Herausforderung",
-      "link": "https://www.pcgames.de/Marvels-Wolverine-Spiel-73466/News/Update-stellt-Spieler-vor-Herausforderung-1561897/",
-      "published": "Sat, 05 Dec 2026 16:30:00 +0100",
+      "title": "Lost Ark: Vier Monate nach der Trennung von Amazon kommt ein riesiges Redesign mit Lost Ark Part Two",
+      "link": "https://www.pcgames.de/Lost-Ark-Spiel-55037/News/Lost-Ark-Part-2-wirft-einiges-im-Spiel-um-1561934/",
+      "published": "Sun, 06 Dec 2026 14:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Resident Evil Requiem: Die Arbeiten am mysteriösen DLC gehen gut voran, aber freut euch nicht zu früh",
-      "link": "https://www.pcgames.de/Resident-Evil-Requiem-Spiel-75240/News/Produzent-verraet-neue-Details-ueber-den-DLC-1561904/",
-      "published": "Sat, 05 Dec 2026 15:30:00 +0100",
+      "title": "Batman: Arkham Asylum – Warner Bros. lässt Inhalte entfernen und gibt so Hinweis auf ein Remake",
+      "link": "https://www.pcgames.de/Batman-Arkham-Asylum-Spiel-18653/News/Geruecht-kuendigt-Remake-von-Arkham-Asylum-an-1561932/",
+      "published": "Sun, 06 Dec 2026 13:15:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "KI-Eklat bei Crusader Kings 3: Ausgerechnet der Chef ist für die umstrittenen Texte verantwortlich",
-      "link": "https://www.pcgames.de/Crusader-Kings-3-Spiel-72294/News/KI-Texte-Chefentwickler-uebernimmt-Verantwortung-1561895/",
-      "published": "Sat, 05 Dec 2026 15:00:00 +0100",
+      "title": "Rocket League trifft Valorant: Leak enthüllt neues Spiel der LoL-Macher",
+      "link": "https://www.pcgames.de/Riot-Games-Firma-218400/News/Leak-zu-neuem-Spiel-Fussball-Rocket-League-Valorant-1561930/",
+      "published": "Sun, 06 Dec 2026 12:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "GTA 6: Live-Show mit Musik aus dem Spiel auf den Game Awards 2026",
-      "link": "https://www.pcgames.de/GTA-6-Spiel-55239/News/GTA-6-Soundtrack-live-bei-den-Game-Awards-2026-1561902/",
-      "published": "Sat, 05 Dec 2026 14:33:00 +0100",
+      "title": "\"Zukunftsverändernde Technologie\": Geoff Keighley kündigt geheimnisvolle Enthüllung bei Game Awards an",
+      "link": "https://www.pcgames.de/The-Game-Awards-Event-259744/News/Geoff-Keighley-kuendigt-Enthuellung-zukunftsveraendernder-Technologie-an-1561912/",
+      "published": "Sun, 06 Dec 2026 11:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Bis zu viermal schneller: Beliebtes Aufbauspiel bekommt nach 13 Jahren eine komplett neue Engine",
-      "link": "https://www.pcgames.de/RimWorld-Spiel-59688/News/Entwickler-wechseln-die-Engine-1561893/",
-      "published": "Sat, 05 Dec 2026 14:00:00 +0100",
+      "title": "WoW Forever: Das neueste Update geht nach hinten los – besonders zwei Klassen leiden darunter",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Update-Pet-Klassen-Lebenspunkte-Blizzard-Hotfix-Forever-1561855/",
+      "published": "Sun, 06 Dec 2026 10:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
