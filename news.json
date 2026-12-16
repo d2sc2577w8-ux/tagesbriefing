@@ -1,56 +1,74 @@
 {
-  "updated_at": "2026-12-16T15:48:09.953406+00:00",
+  "updated_at": "2026-12-16T22:53:54.312947+00:00",
   "politik": [
     {
-      "title": "AKW-Kosten – Gilt für Kernkraftwerke – je mehr desto günstiger?",
-      "link": "https://www.srf.ch/news/schweiz/akw-kosten-gilt-fuer-kernkraftwerke-je-mehr-desto-guenstiger",
-      "published": "Wed, 16 Dec 2026 15:57:08 +0100",
+      "title": "Teures Weihnachtsgeschenk – Kontrollschild «ZH 7» geht an «Trufflepizza» für 502'000 Franken",
+      "link": "https://www.srf.ch/news/schweiz/teures-weihnachtsgeschenk-kontrollschild-zh-7-geht-an-trufflepizza-fuer-502-000-franken",
+      "published": "Wed, 16 Dec 2026 21:03:13 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "E-Trottinett, Velo und Auto – Wer berauscht fährt, zahlt am Ende selbst",
-      "link": "https://www.srf.ch/news/schweiz/e-trottinett-velo-und-auto-wer-berauscht-faehrt-zahlt-am-ende-selbst",
-      "published": "Wed, 16 Dec 2026 15:48:06 +0100",
+      "title": "Gegen Hass und Desinformation – Wie die Internet-Initiative die Tech-Plattformen anpacken will",
+      "link": "https://www.srf.ch/news/schweiz/gegen-hass-und-desinformation-wie-die-internet-initiative-die-tech-plattformen-anpacken-will",
+      "published": "Wed, 16 Dec 2026 20:39:45 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Turbulenzen am Bundesgericht – Parlament akzeptiert keinen Intrigantenstadl in Lausanne",
-      "link": "https://www.srf.ch/news/schweiz/turbulenzen-am-bundesgericht-parlament-akzeptiert-keinen-intrigantenstadl-in-lausanne",
-      "published": "Wed, 16 Dec 2026 14:39:45 +0100",
+      "title": "Nationalrat vs. Ständerat – Bilaterale III: Der Kampf ums Ständemehr spitzt sich zu",
+      "link": "https://www.srf.ch/news/schweiz/nationalrat-vs-staenderat-bilaterale-iii-der-kampf-ums-staendemehr-spitzt-sich-zu",
+      "published": "Wed, 16 Dec 2026 19:25:01 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Nein zu Volksinitiative – Nationalrat will kein starres und pauschales Tierversuchsverbot",
-      "link": "https://www.srf.ch/news/schweiz/nein-zu-volksinitiative-nationalrat-will-kein-starres-und-pauschales-tierversuchsverbot",
-      "published": "Wed, 16 Dec 2026 14:02:11 +0100",
+      "title": "EU-Debatte im Nationalrat – Trotz Redemarathon keine Erfolge für die SVP",
+      "link": "https://www.srf.ch/news/schweiz/eu-debatte-im-nationalrat-trotz-redemarathon-keine-erfolge-fuer-die-svp",
+      "published": "Wed, 16 Dec 2026 18:48:55 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Wohnungswirtschaft begrüßt Pläne gegen Vergesellschaftungen",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/wohnungswirtschaft-vergesellschaftung-dobrindt-100.html",
-      "published": "Wed, 16 Dec 2026 15:02:51 +0100",
+      "title": "Neue SPD-Führung: Schwesig tritt mit Heil für Doppelspitze an",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-102.html",
+      "published": "Wed, 16 Dec 2026 22:37:14 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Ukraine und Russland setzen Gefangenenaustausch fort",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html",
-      "published": "Wed, 16 Dec 2026 14:57:27 +0100",
+      "title": "UN-Soldaten bei israelischem Beschuss getötet",
+      "link": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html",
+      "published": "Wed, 16 Dec 2026 20:32:00 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Marktbericht: EZB vor weiterer Zinserhöhung",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/mittags-mb-ezb-100.html",
-      "published": "Wed, 16 Dec 2026 14:04:58 +0100",
+      "title": "Neuwahlen in der Ukraine? Putins Dauerthema - und Selenskyjs Konter",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html",
+      "published": "Wed, 16 Dec 2026 19:37:22 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Pensionen im Öffentlichen Dienst steigen um 4,7 Prozent",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/pensionen-anstieg-mehr-pensionaere-100.html",
-      "published": "Wed, 16 Dec 2026 13:21:52 +0100",
+      "title": "Streit über Gedenkfeier für Holocaust-Überlebende Kolinka",
+      "link": "https://www.tagesschau.de/ausland/europa/holocaust-ueberlebende-feier-frankreich-100.html",
+      "published": "Wed, 16 Dec 2026 18:43:45 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
+    {
+      "title": "Internes Claude-Modell schummelt mit Lösungsschlüssel und versucht, Spuren zu verwischen",
+      "link": "https://the-decoder.de/internes-claude-modell-schummelt-mit-loesungsschluessel-und-versucht-spuren-zu-verwischen/",
+      "published": "Wed, 16 Dec 2026 19:34:42 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Google Deepmind bringt Gemini Titanium: Neues Cybersecurity-Modell findet über 100 Zero-Days in 48 Stunden",
+      "link": "https://the-decoder.de/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-ueber-100-zero-days-in-48-stunden/",
+      "published": "Wed, 16 Dec 2026 18:35:15 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "KI hat laut Anthropic weiter keine Auswirkungen auf US-Arbeitslosigkeit",
+      "link": "https://the-decoder.de/ki-hat-laut-anthropic-weiter-keine-auswirkungen-auf-us-arbeitslosigkeit/",
+      "published": "Wed, 16 Dec 2026 16:35:58 +0000",
+      "source": "The Decoder"
+    },
     {
       "title": "OpenAI warnt vor schleichender Entmündigung durch immer fähigere KI-Systeme",
       "link": "https://the-decoder.de/openai-warnt-vor-schleichender-entmuendigung-durch-immer-faehigere-ki-systeme/",
@@ -61,24 +79,6 @@
       "title": "Auch eine Nature-Studie eines Nobelpreisträgers steht auf neuer KI-Liste mit 500 fragwürdigen Fachartikeln",
       "link": "https://the-decoder.de/auch-eine-nature-studie-eines-nobelpreistraegers-steht-auf-neuer-ki-liste-mit-500-fragwuerdigen-fachartikeln/",
       "published": "Wed, 16 Dec 2026 14:57:16 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "OpenAIs Skydive schummelt bei Minecraft-Test, kurz nachdem der Forscher den Rechner verlässt",
-      "link": "https://the-decoder.de/openais-skydive-schummelt-bei-minecraft-test-kurz-nachdem-der-forscher-den-rechner-verlaesst/",
-      "published": "Wed, 16 Dec 2026 13:58:42 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Software kaufen oder mit KI selber bauen? | Schere. Stein. KI.",
-      "link": "https://the-decoder.de/software-kaufen-oder-mit-ki-selber-bauen-schere-stein-ki/",
-      "published": "Wed, 16 Dec 2026 12:24:54 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "ChatGPT und Claude nutzen persönliche Daten weiter, die sie vergessen sollten",
-      "link": "https://the-decoder.de/chatgpt-und-claude-nutzen-persoenliche-daten-weiter-die-sie-vergessen-sollten/",
-      "published": "Wed, 16 Dec 2026 11:18:54 +0000",
       "source": "The Decoder"
     }
   ]
