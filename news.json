@@ -1,56 +1,74 @@
 {
-  "updated_at": "2026-12-17T20:17:46.992917+00:00",
+  "updated_at": "2026-12-18T10:56:19.117424+00:00",
   "politik": [
     {
-      "title": "Barrierefreie Abstimmungen – Abstimmungsschablone für Blinde wird 2027 schweizweit eingeführt",
-      "link": "https://www.srf.ch/news/schweiz/barrierefreie-abstimmungen-abstimmungsschablone-fuer-blinde-wird-2027-schweizweit-eingefuehrt",
-      "published": "Thu, 17 Dec 2026 19:28:19 +0100",
+      "title": "Wie Kinder Armut erleben – «Ich hätte gerne ein eigenes Zimmer mit Tür»",
+      "link": "https://www.srf.ch/news/wirtschaft/wie-kinder-armut-erleben-ich-haette-gerne-ein-eigenes-zimmer-mit-tuer",
+      "published": "Fri, 18 Dec 2026 11:37:46 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Overtourism im Alpstein – Innerrhoder Regierung will Gesetz gegen Wildcamping",
-      "link": "https://www.srf.ch/news/schweiz/overtourism-im-alpstein-innerrhoder-regierung-will-gesetz-gegen-wildcamping",
-      "published": "Thu, 17 Dec 2026 18:26:00 +0100",
+      "title": "Internationale Kindsentführung – Was bringt Eltern dazu, ihr Kind zu entführen?",
+      "link": "https://www.srf.ch/news/schweiz/internationale-kindsentfuehrung-was-bringt-eltern-dazu-ihr-kind-zu-entfuehren",
+      "published": "Fri, 18 Dec 2026 10:58:30 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Keine Nachzählung in Freiburg – Vereidigung der Freiburger Regierung steht nichts mehr im Weg",
-      "link": "https://www.srf.ch/news/schweiz/keine-nachzaehlung-in-freiburg-vereidigung-der-freiburger-regierung-steht-nichts-mehr-im-weg",
-      "published": "Thu, 17 Dec 2026 17:48:20 +0100",
+      "title": "Kanton Zürich – Spital Wetzikon ist Konkurs",
+      "link": "https://www.srf.ch/news/schweiz/kanton-zuerich-spital-wetzikon-ist-konkurs",
+      "published": "Fri, 18 Dec 2026 11:19:16 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Unterschätzte Volkskrankheit – Basel als Schlusslicht bei der Einsamkeit – Website soll helfen",
-      "link": "https://www.srf.ch/news/schweiz/unterschaetzte-volkskrankheit-basel-als-schlusslicht-bei-der-einsamkeit-website-soll-helfen",
-      "published": "Thu, 17 Dec 2026 16:45:37 +0100",
+      "title": "Frauenhaus unter Beschuss – Vorwürfe wegen Arbeitsklima im Frauenhaus Aargau-Solothurn",
+      "link": "https://www.srf.ch/news/schweiz/frauenhaus-unter-beschuss-vorwuerfe-wegen-arbeitsklima-im-frauenhaus-aargau-solothurn",
+      "published": "Fri, 18 Dec 2026 09:55:23 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Auch US-Senat überstimmt Trumps Epstein-Veto",
-      "link": "https://www.tagesschau.de/ausland/amerika/epstein-gesetz-trump-veto-kongress-100.html",
-      "published": "Thu, 17 Dec 2026 20:22:08 +0100",
+      "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
+      "published": "Fri, 18 Dec 2026 11:23:08 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Bundestag beschließt Investitionspflicht für Streamingdienste",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/bundestag-beschliesst-investitionspflicht-fuer-streaminganbieter-100.html",
-      "published": "Thu, 17 Dec 2026 19:31:39 +0100",
+      "title": "Marktbericht: DAX startet gemächlich in den Tag",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
+      "published": "Fri, 18 Dec 2026 11:10:01 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Was das Duo Schwesig-Heil für die Koalition bedeuten könnte",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-schwesig-102.html",
-      "published": "Thu, 17 Dec 2026 19:30:17 +0100",
+      "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
+      "published": "Fri, 18 Dec 2026 10:49:53 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
-      "link": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
-      "published": "Thu, 17 Dec 2026 18:52:20 +0100",
+      "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+      "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
+      "published": "Fri, 18 Dec 2026 10:39:20 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
+    {
+      "title": "Perplexity drängt mit Coding-Agenten in den Markt für KI-Programmierung",
+      "link": "https://the-decoder.de/perplexity-draengt-mit-coding-agenten-in-den-markt-fuer-ki-programmierung/",
+      "published": "Fri, 18 Dec 2026 10:39:24 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Open-Source-Agent Hermes bekommt offizielle App für iOS und Android",
+      "link": "https://the-decoder.de/open-source-agent-hermes-bekommt-offizielle-app-fuer-ios-und-android/",
+      "published": "Fri, 18 Dec 2026 09:35:32 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Google verbietet ab Januar 2027 den Zugriff durch KI-Agenten auf seine Werbeplattformen",
+      "link": "https://the-decoder.de/google-verbietet-ab-januar-2027-den-zugriff-durch-ki-agenten-auf-seine-werbeplattformen/",
+      "published": "Fri, 18 Dec 2026 08:44:23 +0000",
+      "source": "The Decoder"
+    },
     {
       "title": "Claude wird zum Diktiertool: Spracheingabe funktioniert jetzt fast überall auf dem Computer",
       "link": "https://the-decoder.de/claude-wird-zum-diktiertool-spracheingabe-funktioniert-jetzt-fast-ueberall-auf-dem-computer/",
@@ -61,24 +79,6 @@
       "title": "KI-Hacker greifen weiter Privatwirtschaft und US-Regierung an",
       "link": "https://the-decoder.de/ki-hacker-greifen-weiter-privatwirtschaft-und-us-regierung-an/",
       "published": "Thu, 17 Dec 2026 18:30:53 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Von Korallen bis Erbgut-Eingriffen: Anthropics KI-Agenten liefern Hunderte vorläufige Biologie-Hypothesen",
-      "link": "https://the-decoder.de/von-korallen-bis-erbgut-eingriffen-anthropics-ki-agenten-liefern-hunderte-vorlaeufige-biologie-hypothesen/",
-      "published": "Thu, 17 Dec 2026 18:20:41 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "iPhone-Nutzer können sich ihre Finanzen jetzt von Googles KI aufschlüsseln lassen",
-      "link": "https://the-decoder.de/iphone-nutzer-koennen-sich-ihre-finanzen-jetzt-von-googles-ki-aufschluesseln-lassen/",
-      "published": "Thu, 17 Dec 2026 17:00:10 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Arm und Anthropic erweitern Model Hardware Standard auf Robotik und Industrieautomation",
-      "link": "https://the-decoder.de/arm-und-anthropic-erweitern-model-hardware-standard-auf-robotik-und-industrieautomation/",
-      "published": "Thu, 17 Dec 2026 16:50:20 +0000",
       "source": "The Decoder"
     }
   ]
