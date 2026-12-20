@@ -1,114 +1,114 @@
 {
-  "updated_at": "2026-12-20T10:36:04.998719+00:00",
+  "updated_at": "2026-12-20T19:47:35.042076+00:00",
   "sport": [
     {
+      "title": "Riesenslalom in Alta Badia – Einzig Pinheiro Braathen stellt Meillard in den Schatten",
+      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-alta-badia-einzig-pinheiro-braathen-stellt-meillard-in-den-schatten",
+      "published": "Sun, 20 Dec 2026 15:12:27 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Nidwaldner nimmts mit Fassung – Odermatts Fazit zu Gröden/Alta Badia: «Gruisig»",
+      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nidwaldner-nimmts-mit-fassung-odermatts-fazit-zu-groeden-alta-badia-gruisig",
+      "published": "Sun, 20 Dec 2026 16:40:07 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "2:1-Sieg gegen Servette – YB nutzt Lugano-Patzer und ist Wintermeister",
+      "link": "https://www.srf.ch/sport/fussball/super-league/2-1-sieg-gegen-servette-yb-nutzt-lugano-patzer-und-ist-wintermeister",
+      "published": "Sun, 20 Dec 2026 18:57:44 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Lange Überzahl gegen Vaduz – Lugano holt spät ein 0:2 auf – und ärgert sich dennoch",
+      "link": "https://www.srf.ch/sport/fussball/super-league/lange-ueberzahl-gegen-vaduz-lugano-holt-spaet-ein-0-2-auf-und-aergert-sich-dennoch",
+      "published": "Sun, 20 Dec 2026 16:24:14 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "18. Runde der Super League – Ein Sion-Konter reicht zum Sieg gegen taumelndes Thun",
+      "link": "https://www.srf.ch/sport/fussball/super-league/18-runde-der-super-league-ein-sion-konter-reicht-zum-sieg-gegen-taumelndes-thun",
+      "published": "Sun, 20 Dec 2026 18:43:10 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Nach angeblichem Einfädler – Überraschungsmann von Val d'Isère gibt seinen Podestplatz zurück",
+      "link": "https://www.srf.ch/sport/ski-alpin/nach-angeblichem-einfaedler-ueberraschungsmann-von-val-d-isere-gibt-seinen-podestplatz-zurueck",
+      "published": "Sun, 20 Dec 2026 17:40:25 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Bundesliga, 14. Runde – Freiburg bodigt Stuttgart spät, Hoffenheim mit Kantersieg",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-14-runde-freiburg-bodigt-stuttgart-spaet-hoffenheim-mit-kantersieg",
+      "published": "Sun, 20 Dec 2026 20:02:14 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "2:1-Sieg gegen Servette – YB nutzt Lugano-Patzer und ist Wintermeister",
+      "link": "https://www.srf.ch/sport/fussball/super-league/2-1-sieg-gegen-servette-yb-nutzt-lugano-patzer-und-ist-wintermeister",
+      "published": "Sun, 20 Dec 2026 18:57:44 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "18. Runde der Super League – Ein Sion-Konter reicht zum Sieg gegen taumelndes Thun",
+      "link": "https://www.srf.ch/sport/fussball/super-league/18-runde-der-super-league-ein-sion-konter-reicht-zum-sieg-gegen-taumelndes-thun",
+      "published": "Sun, 20 Dec 2026 18:43:10 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Premier League: 16. Runde – Ndoye trifft bei Forest-Sieg – Manchester United nun Letzter",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-16-runde-ndoye-trifft-bei-forest-sieg-manchester-united-nun-letzter",
+      "published": "Sun, 20 Dec 2026 19:24:22 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Lange Überzahl gegen Vaduz – Lugano holt spät ein 0:2 auf – und ärgert sich dennoch",
+      "link": "https://www.srf.ch/sport/fussball/super-league/lange-ueberzahl-gegen-vaduz-lugano-holt-spaet-ein-0-2-auf-und-aergert-sich-dennoch",
+      "published": "Sun, 20 Dec 2026 16:24:14 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
       "title": "Trainer Gourvennec angezählt – Seit Mutandwa fehlt, fehlen Servette Tore und Punkte",
       "link": "https://www.srf.ch/sport/fussball/super-league/trainer-gourvennec-angezaehlt-seit-mutandwa-fehlt-fehlen-servette-tore-und-punkte",
       "published": "Sun, 20 Dec 2026 11:18:52 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Beim Stand von 1:0 – FC Basel – FC Zürich wegen Starkregens abgebrochen",
-      "link": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
-      "published": "Sun, 20 Dec 2026 00:39:14 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "3:2-Heimsieg gegen Luzern – GC-Verteidiger Pllana: Zuerst Brummschädel, dann Matchwinner",
-      "link": "https://www.srf.ch/sport/fussball/super-league/3-2-heimsieg-gegen-luzern-gc-verteidiger-pllana-zuerst-brummschaedel-dann-matchwinner",
-      "published": "Sat, 19 Dec 2026 20:21:47 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "2:2 in Lausanne – Daschner und VAR retten St. Gallen einen Punkt",
-      "link": "https://www.srf.ch/sport/fussball/super-league/2-2-in-lausanne-daschner-und-var-retten-st-gallen-einen-punkt",
-      "published": "Sat, 19 Dec 2026 19:57:52 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Finnische Goalie-Legende – Stanley-Cup-Sieger Antti Niemi mit 43 Jahren gestorben",
-      "link": "https://www.srf.ch/sport/eishockey/nhl/finnische-goalie-legende-stanley-cup-sieger-antti-niemi-mit-43-jahren-gestorben",
-      "published": "Sun, 20 Dec 2026 11:22:05 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Im Trainingslager in Spanien – Pogacar schneller als die Polizei erlaubt – bergauf",
-      "link": "https://www.srf.ch/sport/rad/rad-strasse/im-trainingslager-in-spanien-pogacar-schneller-als-die-polizei-erlaubt-bergauf",
-      "published": "Sun, 20 Dec 2026 09:14:03 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Trainer Gourvennec angezählt – Seit Mutandwa fehlt, fehlen Servette Tore und Punkte",
-      "link": "https://www.srf.ch/sport/fussball/super-league/trainer-gourvennec-angezaehlt-seit-mutandwa-fehlt-fehlen-servette-tore-und-punkte",
-      "published": "Sun, 20 Dec 2026 11:18:52 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Beim Stand von 1:0 – FC Basel – FC Zürich wegen Starkregens abgebrochen",
-      "link": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
-      "published": "Sun, 20 Dec 2026 00:39:14 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "3:2-Heimsieg gegen Luzern – GC-Verteidiger Pllana: Zuerst Brummschädel, dann Matchwinner",
-      "link": "https://www.srf.ch/sport/fussball/super-league/3-2-heimsieg-gegen-luzern-gc-verteidiger-pllana-zuerst-brummschaedel-dann-matchwinner",
-      "published": "Sat, 19 Dec 2026 20:21:47 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "2:2 in Lausanne – Daschner und VAR retten St. Gallen einen Punkt",
-      "link": "https://www.srf.ch/sport/fussball/super-league/2-2-in-lausanne-daschner-und-var-retten-st-gallen-einen-punkt",
-      "published": "Sat, 19 Dec 2026 19:57:52 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Bundesliga: 14. Runde – Pleite in Leipzig: BVB verliert Tabellenführung an Leverkusen",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bundesliga-14-runde-pleite-in-leipzig-bvb-verliert-tabellenfuehrung-an-leverkusen",
-      "published": "Sat, 19 Dec 2026 20:25:56 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Schweizer Fussball-News – Aarau trennt sich von Sportchef Zverotic",
-      "link": "https://www.srf.ch/sport/fussball/fussball-allgemein/schweizer-fussball-news-aarau-trennt-sich-von-sportchef-zverotic",
-      "published": "Sat, 19 Dec 2026 16:02:24 +0100",
       "source": "Fussball – News, Analysen & Highlights"
     }
   ],
   "gaming": [
     {
-      "title": "Like a Dragon: Studio-Chef würde sämtliche Spielerinnen gegen Männer eintauschen",
-      "link": "https://www.pcgames.de/Like-a-Dragon-Infinite-Wealth-Spiel-74460/News/Studio-Chef-Weibliche-Spieler-Fans-1562953/",
-      "published": "Sun, 20 Dec 2026 11:30:00 +0100",
+      "title": "Myst: Mitschöpfer des einst meistverkauften PC-Spiels der Welt geht in den Ruhestand",
+      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/myst-rand-miller-cyan-worlds-ruhestand-1562985/",
+      "published": "Sun, 20 Dec 2026 18:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "WoW Forever: Spieler fordern jetzt ein Feature, das für viele den Untergang von Classic einläutete",
-      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-Feature-Retail-Wotlk-Dungeon-Browser-Gruppenfinder-LFG-1562869/",
-      "published": "Sun, 20 Dec 2026 11:00:00 +0100",
+      "title": "Warcraft-Serie von den Fallout-Machern bestätigt: Auch Halo bekommt zweite Chance",
+      "link": "https://www.pcgames.de/Kino-Thema-130800/News/Warcraft-Serie-Fallout-Macher-Halo-Kinofilm-1562979/",
+      "published": "Sun, 20 Dec 2026 18:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "PS6: Release, Preis und Spiele – alles zur Playstation 6",
-      "link": "https://www.pcgames.de/Playstation-6-Konsolen-281371/Specials/PS6-Release-Preis-Spiele-1562613/",
-      "published": "Sun, 20 Dec 2026 10:43:00 +0100",
+      "title": "Primordial Empire: Neurowissenschaftler lässt euch ein eigenes Ökosystem erschaffen",
+      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/primordial-empire-aufbauspiel-playtest-1562983/",
+      "published": "Sun, 20 Dec 2026 16:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Grand Theft Auto 6: Wir beleuchten Gameplay, Story und Technik in der PC Games 01/27 – das erwartet euch in der PC-Version!",
-      "link": "https://www.pcgames.de/PC-Games-Brands-19921/Specials/01-27-Grand-Theft-Auto-6-1562299/",
-      "published": "Sun, 20 Dec 2026 09:30:00 +0100",
+      "title": "Bioshock Remake ohne Schöpfer? Der durfte bei Neuauflage nur 30 Minuten mitreden",
+      "link": "https://www.pcgames.de/Bioshock-3-Spiel-18982/News/Remake-Schoepfer-Ken-Levine-Entwicklung-Rapture-1562977/",
+      "published": "Sun, 20 Dec 2026 15:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "GTA 6 auf dem PC: Diese 12 Mods wünsche ich mir für Rockstars Open World",
-      "link": "https://www.pcgames.de/GTA-6-Spiel-55239/Specials/PC-Version-Mods-1562864/",
-      "published": "Sun, 20 Dec 2026 09:00:00 +0100",
+      "title": "Epic Games: Ein Klick im Spiel, eine böse Überraschung auf dem Konto",
+      "link": "https://www.pcgames.de/Epic-Games-Firma-15421/News/fortnite-nutzungsbedingungen-eltern-haftung-1562980/",
+      "published": "Sun, 20 Dec 2026 15:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Netflix-Serie völlig abgestürzt und seit dem verschollen: Was wurde aus The Witcher?",
-      "link": "https://www.pcgames.de/The-Witcher-Serie-267922/Specials/netflix-staffel-5-1562799/",
-      "published": "Sat, 19 Dec 2026 19:30:00 +0100",
+      "title": "Divinity soll Baldur’s Gate 3 alt aussehen lassen: Termin für Gameplay-Premiere steht fest",
+      "link": "https://www.pcgames.de/Divinity-3-Spiel-21803/News/Erstes-Gameplay-2027-Mass-an-Baldurs-Gate-3-1562976/",
+      "published": "Sun, 20 Dec 2026 14:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
