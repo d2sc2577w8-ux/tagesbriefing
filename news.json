@@ -1,56 +1,38 @@
 {
-  "updated_at": "2026-12-20T19:47:32.946805+00:00",
+  "updated_at": "2026-12-21T12:36:35.159367+00:00",
   "politik": [
     {
-      "title": "Ortsübliche Vergleichsmiete – Wieso Jüngere von Mietzinserhöhungen besonders betroffen sind",
-      "link": "https://www.srf.ch/news/dialog/ortsuebliche-vergleichsmiete-wieso-juengere-von-mietzinserhoehungen-besonders-betroffen-sind",
-      "published": "Sun, 20 Dec 2026 19:18:15 +0100",
+      "title": "Waffenfund – Zoll findet bei Kontrolle in Basel Pistole und Tomahawk in Auto",
+      "link": "https://www.srf.ch/news/schweiz/waffenfund-zoll-findet-bei-kontrolle-in-basel-pistole-und-tomahawk-in-auto",
+      "published": "Mon, 21 Dec 2026 12:42:17 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Wolf im Baselbiet – Nicht nur in Bergen: Wolf löst im Baselbiet Verunsicherung aus",
-      "link": "https://www.srf.ch/news/schweiz/wolf-im-baselbiet-nicht-nur-in-bergen-wolf-loest-im-baselbiet-verunsicherung-aus",
-      "published": "Sun, 20 Dec 2026 19:16:15 +0100",
+      "title": "Sexuelle Übergriffe in Kitas – Winterthurer Kita schliesst nach Missbrauchsvorwürfen",
+      "link": "https://www.srf.ch/news/schweiz/sexuelle-uebergriffe-in-kitas-winterthurer-kita-schliesst-nach-missbrauchsvorwuerfen",
+      "published": "Mon, 21 Dec 2026 12:36:29 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Ersatzwahl im Tessin – SVP-Nationalrat Paolo Pamini will Chiesas Ständeratssitz",
-      "link": "https://www.srf.ch/news/schweiz/ersatzwahl-im-tessin-svp-nationalrat-paolo-pamini-will-chiesas-staenderatssitz",
-      "published": "Sun, 20 Dec 2026 17:54:34 +0100",
+      "title": "Jagdsaison – Wenn es im Wald plötzlich knallt – so verhalten Sie sich richtig",
+      "link": "https://www.srf.ch/news/schweiz/jagdsaison-wenn-es-im-wald-ploetzlich-knallt-so-verhalten-sie-sich-richtig",
+      "published": "Mon, 21 Dec 2026 11:41:01 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Appenzeller Kulturgut – Zipfelchappen lismen: Wie Frauen das Handwerk erhalten",
-      "link": "https://www.srf.ch/news/schweiz/appenzeller-kulturgut-zipfelchappen-lismen-wie-frauen-das-handwerk-erhalten",
-      "published": "Sun, 20 Dec 2026 17:42:14 +0100",
+      "title": "Krise bei Möbelhändler – Ausstehende Bestellungen – Micasa ist trotz Krise zuversichtlich",
+      "link": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/krise-bei-moebelhaendler-ausstehende-bestellungen-micasa-ist-trotz-krise-zuversichtlich",
+      "published": "Mon, 21 Dec 2026 10:17:08 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Hisbollah mobilisiert in Beirut zu Großkundgebung gegen Regierung",
-      "link": "https://www.tagesschau.de/ausland/asien/proteste-im-libanon-worum-geht-es-der-hisbollah-100.html",
-      "published": "Sun, 20 Dec 2026 20:21:40 +0100",
-      "source": "tagesschau.de - Die Nachrichten der ARD"
-    },
-    {
-      "title": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-      "link": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-      "published": "Sun, 20 Dec 2026 18:01:32 +0100",
-      "source": "tagesschau.de - Die Nachrichten der ARD"
-    },
-    {
-      "title": "AfD und jüdisches Leben: Zwischen Schutzversprechen und \"Schuldkult\"",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/afd-juden-antisemitismus-knobloch-weidel-100.html",
-      "published": "Sun, 20 Dec 2026 15:15:49 +0100",
-      "source": "tagesschau.de - Die Nachrichten der ARD"
-    },
-    {
-      "title": "USA: Schule der Weihnachtsmänner",
-      "link": "https://www.tagesschau.de/ausland/usa-weihnachtsmaenner-ausbildung-100.html",
-      "published": "Sun, 20 Dec 2026 13:38:56 +0100",
-      "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
+    {
+      "title": "Google spricht ausnahmsweise ehrlich über die Zukunft des WWW und löscht es direkt wieder",
+      "link": "https://the-decoder.de/google-spricht-ausnahmsweise-ehrlich-ueber-die-zukunft-des-www-und-loescht-es-direkt-wieder/",
+      "published": "Mon, 21 Dec 2026 10:00:47 +0000",
+      "source": "The Decoder"
+    },
     {
       "title": "Microsoft-Chef Nadella: KI-Labore legen Brände und verkaufen dann die Feuerlöscher",
       "link": "https://the-decoder.de/microsoft-chef-nadella-ki-labore-legen-braende-und-verkaufen-dann-die-feuerloescher/",
@@ -73,12 +55,6 @@
       "title": "KI optimiert KI: OpenAI zeigt, wie Sprachmodelle ihre eigene Infrastruktur beschleunigen",
       "link": "https://the-decoder.de/ki-optimiert-ki-openai-zeigt-wie-sprachmodelle-ihre-eigene-infrastruktur-beschleunigen/",
       "published": "Sun, 20 Dec 2026 13:45:05 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Meta nutzt Gespräche mit seinem Muse KI-Chatbot, um Werbung und Inhalte zu personalisieren",
-      "link": "https://the-decoder.de/meta-nutzt-gespraeche-mit-seinem-muse-ki-chatbot-um-werbung-und-inhalte-zu-personalisieren/",
-      "published": "Sun, 20 Dec 2026 13:32:00 +0000",
       "source": "The Decoder"
     }
   ]
