@@ -1,60 +1,84 @@
 {
-  "updated_at": "2026-12-21T12:36:35.159367+00:00",
+  "updated_at": "2026-12-21T22:50:31.636510+00:00",
   "politik": [
     {
-      "title": "Waffenfund – Zoll findet bei Kontrolle in Basel Pistole und Tomahawk in Auto",
-      "link": "https://www.srf.ch/news/schweiz/waffenfund-zoll-findet-bei-kontrolle-in-basel-pistole-und-tomahawk-in-auto",
-      "published": "Mon, 21 Dec 2026 12:42:17 +0100",
+      "title": "Besonderes Adventsfenster – Hommage an Caran d’Ache: Berner gestaltet Schaufenster",
+      "link": "https://www.srf.ch/news/schweiz/besonderes-adventsfenster-hommage-an-caran-d-ache-berner-gestaltet-schaufenster",
+      "published": "Mon, 21 Dec 2026 17:37:38 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Sexuelle Übergriffe in Kitas – Winterthurer Kita schliesst nach Missbrauchsvorwürfen",
-      "link": "https://www.srf.ch/news/schweiz/sexuelle-uebergriffe-in-kitas-winterthurer-kita-schliesst-nach-missbrauchsvorwuerfen",
-      "published": "Mon, 21 Dec 2026 12:36:29 +0100",
+      "title": "Zehn-Millionen-Bahn – Eine Seilbahn bringt Blatten sicher durch den Winter",
+      "link": "https://www.srf.ch/news/schweiz/zehn-millionen-bahn-eine-seilbahn-bringt-blatten-sicher-durch-den-winter",
+      "published": "Mon, 21 Dec 2026 16:55:32 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Jagdsaison – Wenn es im Wald plötzlich knallt – so verhalten Sie sich richtig",
-      "link": "https://www.srf.ch/news/schweiz/jagdsaison-wenn-es-im-wald-ploetzlich-knallt-so-verhalten-sie-sich-richtig",
-      "published": "Mon, 21 Dec 2026 11:41:01 +0100",
+      "title": "Ursache unklar – Universitätsspital Genf kämpft mit IT-Ausfall",
+      "link": "https://www.srf.ch/news/schweiz/ursache-unklar-universitaetsspital-genf-kaempft-mit-it-ausfall",
+      "published": "Mon, 21 Dec 2026 16:46:30 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Krise bei Möbelhändler – Ausstehende Bestellungen – Micasa ist trotz Krise zuversichtlich",
-      "link": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/krise-bei-moebelhaendler-ausstehende-bestellungen-micasa-ist-trotz-krise-zuversichtlich",
-      "published": "Mon, 21 Dec 2026 10:17:08 +0100",
+      "title": "«Assisted Driving» – Tesla bringt neuen Fahrassistenten in die Schweiz",
+      "link": "https://www.srf.ch/news/schweiz/assisted-driving-tesla-bringt-neuen-fahrassistenten-in-die-schweiz",
+      "published": "Mon, 21 Dec 2026 15:35:33 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "UN-Sicherheitsrat nominiert Pollard als vorläufige Generalsekretärin",
+      "link": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html",
+      "published": "Mon, 21 Dec 2026 22:55:27 +0100",
+      "source": "tagesschau.de - Die Nachrichten der ARD"
+    },
+    {
+      "title": "Nach der Explosion in einer Sprengstofffabrik ist Serbien in der Zwickmühle",
+      "link": "https://www.tagesschau.de/ausland/europa/serbien-explosion-sprengstofffabrik-100.html",
+      "published": "Mon, 21 Dec 2026 21:51:23 +0100",
+      "source": "tagesschau.de - Die Nachrichten der ARD"
+    },
+    {
+      "title": "Weihnachten in Gaza zwischen Krieg, Trauer und Zerstörung",
+      "link": "https://www.tagesschau.de/ausland/asien/gaza-weihnachten-102.html",
+      "published": "Mon, 21 Dec 2026 20:20:02 +0100",
+      "source": "tagesschau.de - Die Nachrichten der ARD"
+    },
+    {
+      "title": "Marktbericht: Klares Plus zum Wochenstart",
+      "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+      "published": "Mon, 21 Dec 2026 18:33:03 +0100",
+      "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
     {
-      "title": "Google spricht ausnahmsweise ehrlich über die Zukunft des WWW und löscht es direkt wieder",
-      "link": "https://the-decoder.de/google-spricht-ausnahmsweise-ehrlich-ueber-die-zukunft-des-www-und-loescht-es-direkt-wieder/",
-      "published": "Mon, 21 Dec 2026 10:00:47 +0000",
+      "title": "Anthropics Claude Opus 5.6 und Sonnet 5.6 starten mit besserem Computer Use und visuellen Verständnis",
+      "link": "https://the-decoder.de/anthropics-claude-opus-5-6-und-sonnet-5-6-starten-mit-besserem-computer-use-und-visuellen-verstaendnis/",
+      "published": "Mon, 21 Dec 2026 20:48:47 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "Microsoft-Chef Nadella: KI-Labore legen Brände und verkaufen dann die Feuerlöscher",
-      "link": "https://the-decoder.de/microsoft-chef-nadella-ki-labore-legen-braende-und-verkaufen-dann-die-feuerloescher/",
-      "published": "Sun, 20 Dec 2026 16:27:16 +0000",
+      "title": "OpenAIs und Anthropics beste KI-Modelle könnten bald nur noch für zahlungskräftige Großkunden verfügbar sein",
+      "link": "https://the-decoder.de/openais-und-anthropics-beste-ki-modelle-koennten-bald-nur-noch-fuer-zahlungskraeftige-grosskunden-verfuegbar-sein/",
+      "published": "Mon, 21 Dec 2026 19:11:37 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "Geldgeber werden nervös: OpenAI bekommt Geld nur noch zu härteren Bedingungen",
-      "link": "https://the-decoder.de/geldgeber-werden-nervoes-openai-bekommt-geld-nur-noch-zu-haerteren-bedingungen/",
-      "published": "Sun, 20 Dec 2026 15:38:37 +0000",
+      "title": "OpenAIs GPT-Ada löst ein Forschungsproblem, an dem ein Experte jahrelang gescheitert war",
+      "link": "https://the-decoder.de/openais-gpt-ada-loest-ein-forschungsproblem-an-dem-ein-experte-jahrelang-gescheitert-war/",
+      "published": "Mon, 21 Dec 2026 18:34:59 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "OpenAI, Oracle, Nvidia: Wie Nutzungsbedingungen unabhängige KI-Forschung ausbremsen",
-      "link": "https://the-decoder.de/openai-oracle-nvidia-wie-nutzungsbedingungen-unabhaengige-ki-forschung-ausbremsen/",
-      "published": "Sun, 20 Dec 2026 15:31:23 +0000",
+      "title": "New York verpflichtet KI-Entwickler zur Offenlegung ihrer Trainingsdaten",
+      "link": "https://the-decoder.de/new-york-verpflichtet-ki-entwickler-zur-offenlegung-ihrer-trainingsdaten/",
+      "published": "Mon, 21 Dec 2026 17:16:46 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "KI optimiert KI: OpenAI zeigt, wie Sprachmodelle ihre eigene Infrastruktur beschleunigen",
-      "link": "https://the-decoder.de/ki-optimiert-ki-openai-zeigt-wie-sprachmodelle-ihre-eigene-infrastruktur-beschleunigen/",
-      "published": "Sun, 20 Dec 2026 13:45:05 +0000",
+      "title": "OpenAI startet Partnerprogramm Voyager mit Forschungsmodell GPT-Ada",
+      "link": "https://the-decoder.de/openai-startet-partnerprogramm-voyager-mit-forschungsmodell-gpt-ada/",
+      "published": "Mon, 21 Dec 2026 16:59:31 +0000",
       "source": "The Decoder"
     }
   ]
