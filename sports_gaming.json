@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-21T22:50:33.630317+00:00",
+  "updated_at": "2026-12-22T12:24:50.431504+00:00",
   "sport": [
+    {
+      "title": "5 Niederlagen in 5 Spielen – Die Lions und die Angst vor dem Horror-Dezember",
+      "link": "https://www.srf.ch/sport/eishockey/national-league/5-niederlagen-in-5-spielen-die-lions-und-die-angst-vor-dem-horror-dezember",
+      "published": "Tue, 22 Dec 2026 08:13:48 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "National League am Dienstag – Audio-Konferenz mit Derbys in Kloten und im Tessin",
+      "link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-dienstag-audio-konferenz-mit-derbys-in-kloten-und-im-tessin",
+      "published": "Tue, 22 Dec 2026 07:37:46 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Heftiger Sturz im Training – Mountainbikerin Koller erleidet Schien- und Wadenbeinbruch",
+      "link": "https://www.srf.ch/sport/rad/mountainbike/heftiger-sturz-im-training-mountainbikerin-koller-erleidet-schien-und-wadenbeinbruch",
+      "published": "Tue, 22 Dec 2026 09:08:24 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Internationale Fussball-News vom Dienstag – Neymar macht weiter und verlängert bei Jugendklub Santos",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-neymar-macht-weiter-und-verlaengert-bei-jugendklub-santos",
+      "published": "Tue, 22 Dec 2026 13:04:12 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "News aus der NHL & NBA – Blues siegen spektakulär – Niederhäuser punktet zweistellig",
+      "link": "https://www.srf.ch/sport/mehr-sport/news-aus-der-nhl-nba-blues-siegen-spektakulaer-niederhaeuser-punktet-zweistellig",
+      "published": "Tue, 22 Dec 2026 07:37:06 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
     {
       "title": "4 Schweizer in den Top 12 – Meillard gewinnt Nachtslalom in Alta Badia – Zenhäusern Achter",
       "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/4-schweizer-in-den-top-12-meillard-gewinnt-nachtslalom-in-alta-badia-zenhaeusern-achter",
@@ -8,34 +38,10 @@
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Dreieinhalb WM-Limiten – Dank Meillard, Zenhäusern und Co.: Die Slalom-Asse machen Freude",
-      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/dreieinhalb-wm-limiten-dank-meillard-zenhaeusern-und-co-die-slalom-asse-machen-freude",
-      "published": "Mon, 21 Dec 2026 23:11:09 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "National League am Montag – Gottéron schlägt Langnau auch dank Unterzahl-Spezialist Bertschy",
-      "link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-montag-gotteron-schlaegt-langnau-auch-dank-unterzahl-spezialist-bertschy",
-      "published": "Mon, 21 Dec 2026 22:30:51 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Cup Schweizer Frauen-Eishockey – B-Ligist Sursee schafft es in den Cup-Halbfinal",
-      "link": "https://www.srf.ch/sport/eishockey/frauen-eishockey/cup-schweizer-frauen-eishockey-b-ligist-sursee-schafft-es-in-den-cup-halbfinal",
-      "published": "Mon, 21 Dec 2026 15:50:31 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Tor-Fabrik Young Boys – Nur in Luxemburg fallen mehr Tore als in der Super League",
-      "link": "https://www.srf.ch/sport/fussball/super-league/tor-fabrik-young-boys-nur-in-luxemburg-fallen-mehr-tore-als-in-der-super-league",
-      "published": "Mon, 21 Dec 2026 15:42:02 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Grosse Winter-Rochade? – Dalipi: «Wenn Sanches geht, gehe ich vielleicht zu YB»",
-      "link": "https://www.srf.ch/sport/fussball/super-league/grosse-winter-rochade-dalipi-wenn-sanches-geht-gehe-ich-vielleicht-zu-yb",
-      "published": "Mon, 21 Dec 2026 10:26:10 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+      "title": "Internationale Fussball-News – Neymar macht weiter und verlängert bei Jugendklub Santos",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-neymar-macht-weiter-und-verlaengert-bei-jugendklub-santos",
+      "published": "Tue, 22 Dec 2026 13:04:12 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
       "title": "Premier League, 16. Runde – Manzambi assistiert bei Villa-Sieg gegen Chelsea zweimal",
@@ -66,49 +72,43 @@
       "link": "https://www.srf.ch/sport/fussball/frauen-fussball/im-spanischen-cup-schertenleib-trifft-fuer-barca-aus-grosser-distanz",
       "published": "Mon, 21 Dec 2026 13:19:26 +0100",
       "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Der Nati sagte er zweimal ab – Der Mumm fehlte ihm selten: Warum Kollers Neugier ungebrochen ist",
-      "link": "https://www.srf.ch/sport/fussball/super-league/der-nati-sagte-er-zweimal-ab-der-mumm-fehlte-ihm-selten-warum-kollers-neugier-ungebrochen-ist",
-      "published": "Mon, 21 Dec 2026 12:40:36 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
     }
   ],
   "gaming": [
     {
-      "title": "Harry-Potter-Serie: Erste „Bewertungen“ sollte man mit Vorsicht genießen",
-      "link": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/fole-1-und-2-streamen-bewertungen-1563011/",
-      "published": "Mon, 21 Dec 2026 19:30:00 +0100",
+      "title": "Avengers: Doomsday - Disney und Marvel knicken nach Protesten der Fans ein",
+      "link": "https://www.pcgames.de/Marvel-Firma-85560/News/Doomsday-kino-1563090/",
+      "published": "Tue, 22 Dec 2026 13:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Bis zu 95 Prozent Rabatt: Epic verramscht Hogwarty Legacy, KCD 2, Cyberpunkt und vieles mehr",
-      "link": "https://www.pcgames.de/Epic-Games-Store-Software-269112/Specials/Holiday-Sale-1563066/",
-      "published": "Mon, 21 Dec 2026 18:30:00 +0100",
+      "title": "WoW Forever: Diese Addons nehmen der neuen Classic-Version das letzte bisschen Seele",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/Kolumnen/WoW-Forever-Addons-Spielerinteraktionen-1563059/",
+      "published": "Tue, 22 Dec 2026 12:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "WoW: Ein kurioses Rüstungsphänomen erlebt nach 22 Jahren sein Comeback",
-      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-forever-ruestungen-1563041/",
-      "published": "Mon, 21 Dec 2026 18:00:00 +0100",
+      "title": "WoW Forever Heiler-Logs: Die besten Heiler im Raid – Gewinner und 2 Verlierer",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Heiler-Logs-Raids-1563088/",
+      "published": "Tue, 22 Dec 2026 11:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Neue Spiele im Januar 2027: Die 50 wichtigsten Releases für PC und Konsolen",
-      "link": "https://www.pcgames.de/Spiele-Thema-239104/Specials/Neue-Spiele-im-Januar-2027-Die-wichtigsten-Releases-fuer-PC-und-Konsolen-1562914/",
-      "published": "Mon, 21 Dec 2026 16:30:00 +0100",
+      "title": "WoW Forever hat ein massives PvP-Problem, denn Verlieren lohnt sich mehr als Gewinnen",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-PvP-Rangpunkte-Belohnungen-AFK-Schlachtfelder-1563055/",
+      "published": "Tue, 22 Dec 2026 11:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "WoW Forever: Genialer NPC sollte Wirtschaft retten – Blizzard macht ihn obsolet",
-      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Schwarzmarkt-selbst-ausgehebelt-1563019/",
-      "published": "Mon, 21 Dec 2026 15:00:00 +0100",
+      "title": "WoW Forever: Der nächste lukrative Goldfarm-Spot ist Geschichte",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Goldfarm-Spot-Hotfix-1563082/",
+      "published": "Tue, 22 Dec 2026 10:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "WoW Forever: Kommt jetzt doch die WoW-Marke? Ein Datenbankfund sorgt für Aufregung",
-      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-WoW-Marke-Gold-kaufen-Blizzard-1563017/",
-      "published": "Mon, 21 Dec 2026 13:00:00 +0100",
+      "title": "Mega-Test auf 16 Seiten: Grand Theft Auto 6 und mehr in der play5 01/27!",
+      "link": "https://www.pcgames.de/play5-Brands-276955/Specials/01-27-Grand-Theft-Auto-6-1561203/",
+      "published": "Tue, 22 Dec 2026 09:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
