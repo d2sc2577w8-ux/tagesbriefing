@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-23T11:59:14.889431+00:00",
+  "updated_at": "2026-12-23T21:04:18.516179+00:00",
   "sport": [
+    {
+      "title": "Ohne Super-League-Erfolg – Basel trennt sich von Jokanovic",
+      "link": "https://www.srf.ch/sport/fussball/super-league/ohne-super-league-erfolg-basel-trennt-sich-von-jokanovic",
+      "published": "Wed, 23 Dec 2026 18:11:32 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "National League am Mittwoch – Audio-Konferenz mit dem vollen Programm vor der Weihnachtspause",
+      "link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-audio-konferenz-mit-dem-vollen-programm-vor-der-weihnachtspause",
+      "published": "Wed, 23 Dec 2026 19:40:40 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "News aus der National League vom Mittwoch – Nussbaumer per sofort nach Genf – Ambri-Berufung abgewiesen",
+      "link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-nussbaumer-per-sofort-nach-genf-ambri-berufung-abgewiesen",
+      "published": "Wed, 23 Dec 2026 14:22:27 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
     {
       "title": "Treue Seele Anna Schmidhauser – Die Tigers bescheren ihrem 104-jährigen Fan eine Freude",
       "link": "https://www.srf.ch/sport/eishockey/national-league/treue-seele-anna-schmidhauser-die-tigers-bescheren-ihrem-104-jaehrigen-fan-eine-freude",
@@ -8,15 +26,9 @@
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "News aus der National League vom Mittwoch – Nussbaumer schliesst sich frühzeitig Genf-Servette an",
-      "link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-nussbaumer-schliesst-sich-fruehzeitig-genf-servette-an",
-      "published": "Wed, 23 Dec 2026 12:15:37 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "National League am Mittwoch – Audio-Konferenz mit dem vollen Programm vor der Weihnachtspause",
-      "link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-audio-konferenz-mit-dem-vollen-programm-vor-der-weihnachtspause",
-      "published": "Wed, 23 Dec 2026 08:13:31 +0100",
+      "title": "Internationale Fussball-News – Fink übernimmt in Karlsruhe – 8 Jahre Haft für Promes",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-fink-uebernimmt-in-karlsruhe-8-jahre-haft-fuer-promes",
+      "published": "Wed, 23 Dec 2026 13:39:04 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
@@ -26,16 +38,16 @@
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "News aus der Super League – Beyer von Winterthur zurück zu Vaduz",
-      "link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-beyer-von-winterthur-zurueck-zu-vaduz",
-      "published": "Wed, 23 Dec 2026 11:16:03 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+      "title": "Ohne Super-League-Erfolg – Basel trennt sich von Jokanovic",
+      "link": "https://www.srf.ch/sport/fussball/super-league/ohne-super-league-erfolg-basel-trennt-sich-von-jokanovic",
+      "published": "Wed, 23 Dec 2026 18:11:32 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
-      "title": "Vier Rennen in neun Tagen – Der Radquer-Weltcup gönnt sich über die Festtage keine Pause",
-      "link": "https://www.srf.ch/sport/rad/vier-rennen-in-neun-tagen-der-radquer-weltcup-goennt-sich-ueber-die-festtage-keine-pause",
-      "published": "Wed, 23 Dec 2026 09:03:19 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+      "title": "Internationale Fussball-News – Fink übernimmt in Karlsruhe – 8 Jahre Haft für Promes",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-fink-uebernimmt-in-karlsruhe-8-jahre-haft-fuer-promes",
+      "published": "Wed, 23 Dec 2026 13:39:04 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
       "title": "News aus der Super League – Beyer von Winterthur zurück zu Vaduz",
@@ -60,55 +72,43 @@
       "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-neymar-verlaengert-bei-santos-kerr-kehrt-zu-chelsea-zurueck",
       "published": "Tue, 22 Dec 2026 20:32:15 +0100",
       "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Premier League, 16. Runde – Manzambi assistiert bei Villa-Sieg gegen Chelsea zweimal",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/premier-league-16-runde-manzambi-assistiert-bei-villa-sieg-gegen-chelsea-zweimal",
-      "published": "Mon, 21 Dec 2026 23:13:05 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Internationale Fussball-News – Martinez folgt bei den USA auf Pochettino",
-      "link": "https://www.srf.ch/sport/fussball/fussball-allgemein/internationale-fussball-news-martinez-folgt-bei-den-usa-auf-pochettino",
-      "published": "Mon, 21 Dec 2026 16:13:01 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
     }
   ],
   "gaming": [
     {
-      "title": "WoW Forever: Blizzard geht dem nächsten Solo-Farm an die Gurgel … arme Schurken",
-      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Solo-Farm-Nerf-Forever-Schurken-Gordok-1563165/",
-      "published": "Wed, 23 Dec 2026 12:30:00 +0100",
+      "title": "Zak McKracken lässt grüßen: Neues Retro-Adventure erscheint endlich auf Steam (Update)",
+      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Sarah-Baker-und-der-Tempel-der-Hoffnung-Adventure-Termin-1562655/",
+      "published": "Wed, 23 Dec 2026 19:45:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "GTA 6 erst zu Weihnachten bekommen? Neue Zahlen zeigen, dass ihr euch nicht beeilen müsst",
-      "link": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Spieler-Story-Durchgespielt-Statistik-Zahlen-1563161/",
-      "published": "Wed, 23 Dec 2026 12:00:00 +0100",
+      "title": "Destiny: NetEase zieht den Stecker - Rising wird abgeschaltet",
+      "link": "https://www.pcgames.de/Destiny-2-Spiel-59880/News/rising-server-abgeschaltet-1563182/",
+      "published": "Wed, 23 Dec 2026 19:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "In Deutschland undenkbar: Final Fantasy bekommt offiziellen Ehrentag in Japan",
-      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Final-Fantasy-Ehrentag-Rollenspielreihe-1563160/",
-      "published": "Wed, 23 Dec 2026 11:30:00 +0100",
+      "title": "Zelda-Kinofilm: Gestorbener Link im Trailer? Statue und Untoter werfen Fragen auf",
+      "link": "https://www.pcgames.de/The-Legend-of-Zelda-Thema-279632/News/trailer-link-1563189/",
+      "published": "Wed, 23 Dec 2026 18:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Immer mehr Spieler erreichen Level 60 – und genau das könnte für WoW: Forever zum Problem werden",
-      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-Spielerzahlen-Alt-Charaktere-Gilden-Motivation-1563139/",
-      "published": "Wed, 23 Dec 2026 11:00:00 +0100",
+      "title": "WoW: Seit 17 Jahren macht diese Zwergengilde der Horde das Leben zur Hölle",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-forever-zwerge-1563181/",
+      "published": "Wed, 23 Dec 2026 18:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Populous: Strategie-Klassiker kehrt nach 28 Jahren gleich doppelt zurück",
-      "link": "https://www.pcgames.de/Populous-Spiel-28215/News/Populous-Remakes-von-Fans-nach-28-Jahren-1563158/",
-      "published": "Wed, 23 Dec 2026 10:45:00 +0100",
+      "title": "Stardew Valley trifft Satisfactory: Farmbotic kostenlos testen",
+      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Farmbotic-gratis-testen-1563219/",
+      "published": "Wed, 23 Dec 2026 17:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Marathon kämpft um Spieler – jetzt kündigt Bungie eine kostenlose Version an",
-      "link": "https://www.pcgames.de/Marathon-Spiel-74285/News/Kostenlos-spielbar-wann-Gratis-Version-Release-1563156/",
-      "published": "Wed, 23 Dec 2026 10:30:00 +0100",
+      "title": "Droht Dwayne Johnson ein Flop im Kino? Jumanji startet mit einem Minusrekord bei den Kritiken",
+      "link": "https://www.pcgames.de/Kino-Thema-130800/News/jumanji-open-world-kritiken-bewertungen-dwayne-johnson-1563215/",
+      "published": "Wed, 23 Dec 2026 17:15:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
