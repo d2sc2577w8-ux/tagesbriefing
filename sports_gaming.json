@@ -1,41 +1,53 @@
 {
-  "updated_at": "2026-12-22T21:14:32.499775+00:00",
+  "updated_at": "2026-12-23T11:59:14.889431+00:00",
   "sport": [
     {
-      "title": "Frauen-Slalom in Courchevel – Rast bei Colturis Gala-Auftritt Zweite – Bestresultat für Egloff",
-      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/frauen-slalom-in-courchevel-rast-bei-colturis-gala-auftritt-zweite-bestresultat-fuer-egloff",
-      "published": "Tue, 22 Dec 2026 22:04:17 +0100",
+      "title": "Treue Seele Anna Schmidhauser – Die Tigers bescheren ihrem 104-jährigen Fan eine Freude",
+      "link": "https://www.srf.ch/sport/eishockey/national-league/treue-seele-anna-schmidhauser-die-tigers-bescheren-ihrem-104-jaehrigen-fan-eine-freude",
+      "published": "Wed, 23 Dec 2026 12:05:10 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "National League am Dienstag – Audio-Konferenz mit Derbys in Kloten und im Tessin",
-      "link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-dienstag-audio-konferenz-mit-derbys-in-kloten-und-im-tessin",
-      "published": "Tue, 22 Dec 2026 19:37:12 +0100",
+      "title": "News aus der National League vom Mittwoch – Nussbaumer schliesst sich frühzeitig Genf-Servette an",
+      "link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-nussbaumer-schliesst-sich-fruehzeitig-genf-servette-an",
+      "published": "Wed, 23 Dec 2026 12:15:37 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Goalie wird bald 40 – Reto Berra: Nichts geht über Erfahrung",
-      "link": "https://www.srf.ch/sport/eishockey/national-league/goalie-wird-bald-40-reto-berra-nichts-geht-ueber-erfahrung",
-      "published": "Tue, 22 Dec 2026 18:44:44 +0100",
+      "title": "National League am Mittwoch – Audio-Konferenz mit dem vollen Programm vor der Weihnachtspause",
+      "link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-audio-konferenz-mit-dem-vollen-programm-vor-der-weihnachtspause",
+      "published": "Wed, 23 Dec 2026 08:13:31 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Neuen Klub gefunden – Nach Ausmusterung beim HCD: Lemieux unterschreibt bei Sparta Prag",
-      "link": "https://www.srf.ch/sport/eishockey/national-league/neuen-klub-gefunden-nach-ausmusterung-beim-hcd-lemieux-unterschreibt-bei-sparta-prag",
-      "published": "Tue, 22 Dec 2026 14:28:08 +0100",
+      "title": "Weitere Sport-News des Tages – Die Triathlon-EM ist 2028 zu Gast in St. Moritz",
+      "link": "https://www.srf.ch/sport/mehr-sport/allgemein/weitere-sport-news-des-tages-die-triathlon-em-ist-2028-zu-gast-in-st-moritz",
+      "published": "Wed, 23 Dec 2026 10:24:41 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "News aus der National League – Servette vier bis sechs Wochen ohne Goalie Charlin",
-      "link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-servette-vier-bis-sechs-wochen-ohne-goalie-charlin",
-      "published": "Tue, 22 Dec 2026 15:50:13 +0100",
+      "title": "News aus der Super League – Beyer von Winterthur zurück zu Vaduz",
+      "link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-beyer-von-winterthur-zurueck-zu-vaduz",
+      "published": "Wed, 23 Dec 2026 11:16:03 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "Prozess in Argentinien – Lange Haftstrafen im Maradona-Prozess",
-      "link": "https://www.srf.ch/news/international/prozess-in-argentinien-lange-haftstrafen-im-maradona-prozess",
-      "published": "Tue, 22 Dec 2026 19:19:09 +0100",
+      "title": "Vier Rennen in neun Tagen – Der Radquer-Weltcup gönnt sich über die Festtage keine Pause",
+      "link": "https://www.srf.ch/sport/rad/vier-rennen-in-neun-tagen-der-radquer-weltcup-goennt-sich-ueber-die-festtage-keine-pause",
+      "published": "Wed, 23 Dec 2026 09:03:19 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "News aus der Super League – Beyer von Winterthur zurück zu Vaduz",
+      "link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-beyer-von-winterthur-zurueck-zu-vaduz",
+      "published": "Wed, 23 Dec 2026 11:16:03 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Team der Stunde in Italien – Beflügeltes Lazio holt sich die «Supercoppa» gegen Inter",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/team-der-stunde-in-italien-befluegeltes-lazio-holt-sich-die-supercoppa-gegen-inter",
+      "published": "Wed, 23 Dec 2026 09:05:44 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
       "title": "Bescherung in der Super League – Wellness für Lugano – Pyramiden für den FCZ – Beton für Thun",
@@ -60,55 +72,43 @@
       "link": "https://www.srf.ch/sport/fussball/fussball-allgemein/internationale-fussball-news-martinez-folgt-bei-den-usa-auf-pochettino",
       "published": "Mon, 21 Dec 2026 16:13:01 +0100",
       "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Tor-Fabrik Young Boys – Nur in Luxemburg fallen mehr Tore als in der Super League",
-      "link": "https://www.srf.ch/sport/fussball/super-league/tor-fabrik-young-boys-nur-in-luxemburg-fallen-mehr-tore-als-in-der-super-league",
-      "published": "Mon, 21 Dec 2026 15:42:02 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "News rund um die Frauen-Nati – Schweizerinnen in Zürich gegen die Weltmeisterinnen aus Spanien",
-      "link": "https://www.srf.ch/sport/fussball/frauen-nationalteam/news-rund-um-die-frauen-nati-schweizerinnen-in-zuerich-gegen-die-weltmeisterinnen-aus-spanien",
-      "published": "Mon, 21 Dec 2026 15:20:02 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
     }
   ],
   "gaming": [
     {
-      "title": "Nach 18 Jahren an einem Freitag, den 13.: Eine der größten Horror-Ikonen der Kinogeschichte – Jason kehrt endlich zurück",
-      "link": "https://www.pcgames.de/Kino-Thema-130800/News/freitag-13-kinofilm-jason-schauspieler-weisse-maske-horrorfilm-1563138/",
-      "published": "Tue, 22 Dec 2026 19:30:00 +0100",
+      "title": "WoW Forever: Blizzard geht dem nächsten Solo-Farm an die Gurgel … arme Schurken",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Solo-Farm-Nerf-Forever-Schurken-Gordok-1563165/",
+      "published": "Wed, 23 Dec 2026 12:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Epic Games Store verschenkt neues Spiel, dieses Mal auch wieder in Deutschland",
-      "link": "https://www.pcgames.de/Epic-Games-Store-Software-269112/News/Neues-Gratis-Spiel-Weihnachtsaktion-Dezember-1563084/",
-      "published": "Tue, 22 Dec 2026 18:30:00 +0100",
+      "title": "GTA 6 erst zu Weihnachten bekommen? Neue Zahlen zeigen, dass ihr euch nicht beeilen müsst",
+      "link": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Spieler-Story-Durchgespielt-Statistik-Zahlen-1563161/",
+      "published": "Wed, 23 Dec 2026 12:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Dune: Awakening bedient sich 2027 bei Conan Exiles – und die Spieler freut's",
-      "link": "https://www.pcgames.de/Dune-Awakening-Spiel-73843/News/neues-feature-1563105/",
-      "published": "Tue, 22 Dec 2026 18:00:00 +0100",
+      "title": "In Deutschland undenkbar: Final Fantasy bekommt offiziellen Ehrentag in Japan",
+      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Final-Fantasy-Ehrentag-Rollenspielreihe-1563160/",
+      "published": "Wed, 23 Dec 2026 11:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Horror-Meisterwerk The Shining kehrt nach fast 50 Jahren mit besonderem Extra zurück",
-      "link": "https://www.pcgames.de/Kino-Thema-130800/News/The-Shining-4k-Blu-Ray-Criterion-Collection-Extra-Lang-1563098/",
-      "published": "Tue, 22 Dec 2026 17:00:00 +0100",
+      "title": "Immer mehr Spieler erreichen Level 60 – und genau das könnte für WoW: Forever zum Problem werden",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-Spielerzahlen-Alt-Charaktere-Gilden-Motivation-1563139/",
+      "published": "Wed, 23 Dec 2026 11:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "WoW: Blizzard entschädigt Spieler mit zusätzlichen Bonuswürfen",
-      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-midnight-bonuswurf-1563121/",
-      "published": "Tue, 22 Dec 2026 17:00:00 +0100",
+      "title": "Populous: Strategie-Klassiker kehrt nach 28 Jahren gleich doppelt zurück",
+      "link": "https://www.pcgames.de/Populous-Spiel-28215/News/Populous-Remakes-von-Fans-nach-28-Jahren-1563158/",
+      "published": "Wed, 23 Dec 2026 10:45:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "One Piece: Die ganze Wahrheit zu God Valley bringt nicht der Manga, sondern ein Kinofilm",
-      "link": "https://www.pcgames.de/One-Piece-Brands-204699/News/God-Valley-Kinofilm-1563128/",
-      "published": "Tue, 22 Dec 2026 16:30:00 +0100",
+      "title": "Marathon kämpft um Spieler – jetzt kündigt Bungie eine kostenlose Version an",
+      "link": "https://www.pcgames.de/Marathon-Spiel-74285/News/Kostenlos-spielbar-wann-Gratis-Version-Release-1563156/",
+      "published": "Wed, 23 Dec 2026 10:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
