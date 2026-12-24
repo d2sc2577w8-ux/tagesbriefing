@@ -1,56 +1,38 @@
 {
-  "updated_at": "2026-12-24T12:07:47.839509+00:00",
+  "updated_at": "2026-12-24T21:01:17.455564+00:00",
   "politik": [
     {
-      "title": "Zweiter Fall der Saison – Stockente in Schaffhausen stirbt an Vogelgrippe",
-      "link": "https://www.srf.ch/news/schweiz/zweiter-fall-der-saison-stockente-in-schaffhausen-stirbt-an-vogelgrippe",
-      "published": "Thu, 24 Dec 2026 11:46:41 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Bergluft, Kultur, Familie – So verbringen die Bundesrätinnen und Bundesräte Weihnachten",
-      "link": "https://www.srf.ch/news/schweiz/bergluft-kultur-familie-so-verbringen-die-bundesraetinnen-und-bundesraete-weihnachten",
-      "published": "Thu, 24 Dec 2026 09:59:45 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Bundespräsident zieht Bilanz – Guy Parmelin spricht zum Abschied vom «Verschleiss der Macht»",
-      "link": "https://www.srf.ch/news/dialog/bundespraesident-zieht-bilanz-guy-parmelin-spricht-zum-abschied-vom-verschleiss-der-macht",
-      "published": "Thu, 24 Dec 2026 08:01:17 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Ständeratswahlen 2027 – Die kleine Kammer wird umgekrempelt",
-      "link": "https://www.srf.ch/news/schweiz/staenderatswahlen-2027-die-kleine-kammer-wird-umgekrempelt",
-      "published": "Thu, 24 Dec 2026 07:00:29 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Mehrere Tote durch Selbstmordanschlag in Pakistan",
-      "link": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html",
-      "published": "Thu, 24 Dec 2026 12:51:01 +0100",
+      "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
+      "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
+      "published": "Thu, 24 Dec 2026 21:11:33 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-      "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-      "published": "Thu, 24 Dec 2026 12:35:39 +0100",
+      "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
+      "published": "Thu, 24 Dec 2026 19:00:35 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "EU-Staatschefs fordern Verlängerung der Waffenruhe in der Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html",
-      "published": "Thu, 24 Dec 2026 11:55:27 +0100",
+      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
+      "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
+      "published": "Thu, 24 Dec 2026 17:17:52 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Wirtschaftsweise Schnitzer erwartet kräftigen Anstieg bei Spritpreisen",
-      "link": "https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
-      "published": "Thu, 24 Dec 2026 11:15:40 +0100",
+      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
+      "published": "Thu, 24 Dec 2026 17:31:03 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
+    {
+      "title": "KI programmiert zunehmend allein: Claude-Code-Erfinder teilt aktuelle Tipps zur optimalen Nutzung des KI-Coding-Tools",
+      "link": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/",
+      "published": "Thu, 24 Dec 2026 13:45:33 +0000",
+      "source": "The Decoder"
+    },
     {
       "title": "Google veröffentlicht \"Gemini Helium for cyber\" als neues KI-Modell für die Cyberabwehr",
       "link": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/",
@@ -73,12 +55,6 @@
       "title": "Mathematiker werfen Anthropic vor, Millionen US-Dollar für unlesbare KI-Beweise zu verschleudern",
       "link": "https://the-decoder.de/mathematiker-werfen-anthropic-vor-millionen-us-dollar-fuer-unlesbare-ki-beweise-zu-verschleudern/",
       "published": "Thu, 24 Dec 2026 09:07:30 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "ChatGPT wird zum Tonstudio: Geräusche und Musik entstehen jetzt per Texteingabe",
-      "link": "https://the-decoder.de/chatgpt-wird-zum-tonstudio-geraeusche-und-musik-entstehen-jetzt-per-texteingabe/",
-      "published": "Thu, 24 Dec 2026 08:29:06 +0000",
       "source": "The Decoder"
     }
   ]
