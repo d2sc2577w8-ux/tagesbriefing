@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-25T11:56:34.429611+00:00",
+  "updated_at": "2026-12-25T21:06:51.469560+00:00",
   "politik": [
+    {
+      "title": "Heimlich filmende Brillen – «Mittlerweile sind Millionen Smart Glasses im Umlauf»",
+      "link": "https://www.srf.ch/news/schweiz/heimlich-filmende-brillen-mittlerweile-sind-millionen-smart-glasses-im-umlauf",
+      "published": "Fri, 25 Dec 2026 20:07:11 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Plötzlich Rockstar – Britische Kultrocker «Nazareth» touren mit Baselbieter Leadsänger",
+      "link": "https://www.srf.ch/news/schweiz/ploetzlich-rockstar-britische-kultrocker-nazareth-touren-mit-baselbieter-leadsaenger",
+      "published": "Fri, 25 Dec 2026 16:35:39 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Wildwest bei E-Bikes – Fatbikes aus dem Internet: zu schnell, zu gefährlich",
+      "link": "https://www.srf.ch/news/dialog/wildwest-bei-e-bikes-fatbikes-aus-dem-internet-zu-schnell-zu-gefaehrlich",
+      "published": "Fri, 25 Dec 2026 15:04:06 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
     {
       "title": "Innovation und Forschung – Schweizer Innovationen: Von Mikrobots bis Flugtreibstoff",
       "link": "https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff",
@@ -8,77 +26,59 @@
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Preise an Zapfsäulen sinken – Treibstoffversorgung: Lage in der Schweiz entspannt sich",
-      "link": "https://www.srf.ch/news/schweiz/preise-an-zapfsaeulen-sinken-treibstoffversorgung-lage-in-der-schweiz-entspannt-sich",
-      "published": "Fri, 25 Dec 2026 08:17:15 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Endspurt an Heiligabend – Verhaltenes Weihnachtsgeschäft trotz Last-Minute-Einkäufen",
-      "link": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen",
-      "published": "Thu, 24 Dec 2026 20:19:56 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Kurioser Christbaumschmuck – Wenn die Bratwurst neben dem Senf am Christbaum hängt",
-      "link": "https://www.srf.ch/news/schweiz/kurioser-christbaumschmuck-wenn-die-bratwurst-neben-dem-senf-am-christbaum-haengt",
-      "published": "Thu, 24 Dec 2026 18:46:34 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
-      "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
-      "published": "Fri, 25 Dec 2026 12:30:37 +0100",
+      "title": "EU: Sorgenvoller Blick auf viele Wahlen",
+      "link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
+      "published": "Fri, 25 Dec 2026 20:21:23 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
-      "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
-      "published": "Fri, 25 Dec 2026 12:45:40 +0100",
+      "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
+      "link": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
+      "published": "Fri, 25 Dec 2026 19:41:30 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-      "published": "Fri, 25 Dec 2026 11:21:38 +0100",
+      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
+      "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
+      "published": "Fri, 25 Dec 2026 19:09:04 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-      "published": "Fri, 25 Dec 2026 09:23:47 +0100",
+      "title": "Kirchen rufen zu mehr Mitgefühl auf",
+      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
+      "published": "Fri, 25 Dec 2026 17:02:39 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
     {
+      "title": "FlashCUA ist eine schnelle Open-Source-Alternative zu OpenAIs Skydive",
+      "link": "https://the-decoder.de/flashcua-ist-eine-schnelle-open-source-alternative-zu-openais-skydive/",
+      "published": "Fri, 25 Dec 2026 19:06:47 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt",
+      "link": "https://the-decoder.de/nvidia-veroeffentlicht-open-source-ki-tool-das-realistische-3d-videos-direkt-aus-programmcode-erzeugt/",
+      "published": "Fri, 25 Dec 2026 18:27:28 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Datenschutz geht vor: Niederlande verbieten Metas KI-Kamerabrille",
+      "link": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/",
+      "published": "Fri, 25 Dec 2026 14:25:23 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen",
+      "link": "https://the-decoder.de/chatgpt-als-suchmaschine-openai-erklaert-wie-eure-persoenlichen-inhalte-euer-suchergebnis-bestimmen/",
+      "published": "Fri, 25 Dec 2026 14:05:20 +0000",
+      "source": "The Decoder"
+    },
+    {
       "title": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
       "link": "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/",
       "published": "Fri, 25 Dec 2026 10:15:53 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Prose und EcoHuman-1 sollen KI-Texte so umschreiben, dass Detektoren sie für menschlich halten",
-      "link": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/",
-      "published": "Fri, 25 Dec 2026 09:20:41 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Selbst die besten KI-Assistenten scheitern laut neuem Deepmind-Benchmark an fast jeder dritten Alltagsaufgabe",
-      "link": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/",
-      "published": "Fri, 25 Dec 2026 08:00:10 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "KI programmiert zunehmend allein: Claude-Code-Erfinder teilt aktuelle Tipps zur optimalen Nutzung des KI-Coding-Tools",
-      "link": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/",
-      "published": "Thu, 24 Dec 2026 13:45:33 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Google veröffentlicht \"Gemini Helium for cyber\" als neues KI-Modell für die Cyberabwehr",
-      "link": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/",
-      "published": "Thu, 24 Dec 2026 11:37:27 +0000",
       "source": "The Decoder"
     }
   ]
