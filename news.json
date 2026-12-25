@@ -1,32 +1,74 @@
 {
-  "updated_at": "2026-12-24T21:01:17.455564+00:00",
+  "updated_at": "2026-12-25T11:56:34.429611+00:00",
   "politik": [
     {
-      "title": "DR Kongo: Mindestens 115 Tote nach schwerem Regen in Kinshasa",
-      "link": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html",
-      "published": "Thu, 24 Dec 2026 21:11:33 +0100",
+      "title": "Innovation und Forschung – Schweizer Innovationen: Von Mikrobots bis Flugtreibstoff",
+      "link": "https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff",
+      "published": "Fri, 25 Dec 2026 10:46:59 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Preise an Zapfsäulen sinken – Treibstoffversorgung: Lage in der Schweiz entspannt sich",
+      "link": "https://www.srf.ch/news/schweiz/preise-an-zapfsaeulen-sinken-treibstoffversorgung-lage-in-der-schweiz-entspannt-sich",
+      "published": "Fri, 25 Dec 2026 08:17:15 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Endspurt an Heiligabend – Verhaltenes Weihnachtsgeschäft trotz Last-Minute-Einkäufen",
+      "link": "https://www.srf.ch/news/schweiz/endspurt-an-heiligabend-verhaltenes-weihnachtsgeschaeft-trotz-last-minute-einkaeufen",
+      "published": "Thu, 24 Dec 2026 20:19:56 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Kurioser Christbaumschmuck – Wenn die Bratwurst neben dem Senf am Christbaum hängt",
+      "link": "https://www.srf.ch/news/schweiz/kurioser-christbaumschmuck-wenn-die-bratwurst-neben-dem-senf-am-christbaum-haengt",
+      "published": "Thu, 24 Dec 2026 18:46:34 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+      "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
+      "published": "Fri, 25 Dec 2026 12:30:37 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Aus Oleschky evakuiert: \"Der Hund ist mir von meiner Frau geblieben\"",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-oleschky-evakuierung-100.html",
-      "published": "Thu, 24 Dec 2026 19:00:35 +0100",
+      "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
+      "link": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
+      "published": "Fri, 25 Dec 2026 12:45:40 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "link": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-      "published": "Thu, 24 Dec 2026 17:17:52 +0100",
+      "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
+      "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
+      "published": "Fri, 25 Dec 2026 11:21:38 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Waffenruhe im Ukraine-Krieg scheint weitgehend zu halten",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html",
-      "published": "Thu, 24 Dec 2026 17:31:03 +0100",
+      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
+      "link": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
+      "published": "Fri, 25 Dec 2026 09:23:47 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
+    {
+      "title": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
+      "link": "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/",
+      "published": "Fri, 25 Dec 2026 10:15:53 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Prose und EcoHuman-1 sollen KI-Texte so umschreiben, dass Detektoren sie für menschlich halten",
+      "link": "https://the-decoder.de/prose-und-ecohuman-1-sollen-ki-texte-so-umschreiben-dass-detektoren-sie-fuer-menschlich-halten/",
+      "published": "Fri, 25 Dec 2026 09:20:41 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Selbst die besten KI-Assistenten scheitern laut neuem Deepmind-Benchmark an fast jeder dritten Alltagsaufgabe",
+      "link": "https://the-decoder.de/selbst-die-besten-ki-assistenten-scheitern-laut-neuem-deepmind-benchmark-an-fast-jeder-dritten-alltagsaufgabe/",
+      "published": "Fri, 25 Dec 2026 08:00:10 +0000",
+      "source": "The Decoder"
+    },
     {
       "title": "KI programmiert zunehmend allein: Claude-Code-Erfinder teilt aktuelle Tipps zur optimalen Nutzung des KI-Coding-Tools",
       "link": "https://the-decoder.de/ki-programmiert-zunehmend-allein-claude-code-erfinder-teilt-aktuelle-tipps-zur-optimalen-nutzung-des-ki-coding-tools/",
@@ -37,24 +79,6 @@
       "title": "Google veröffentlicht \"Gemini Helium for cyber\" als neues KI-Modell für die Cyberabwehr",
       "link": "https://the-decoder.de/google-veroeffentlicht-gemini-helium-for-cyber-als-neues-ki-modell-fuer-die-cyberabwehr/",
       "published": "Thu, 24 Dec 2026 11:37:27 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Anthropics Claude-Forschungsförderung befeuert Vertrauensdebatte zwischen Wissenschaft und KI-Laboren",
-      "link": "https://the-decoder.de/anthropics-claude-forschungsfoerderung-befeuert-vertrauensdebatte-zwischen-wissenschaft-und-ki-laboren/",
-      "published": "Thu, 24 Dec 2026 10:57:16 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "OpenAI will eine staatliche Aufsicht für die mächtigsten KI-Systeme der Welt",
-      "link": "https://the-decoder.de/openai-will-eine-staatliche-aufsicht-fuer-die-maechtigsten-ki-systeme-der-welt/",
-      "published": "Thu, 24 Dec 2026 09:31:58 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Mathematiker werfen Anthropic vor, Millionen US-Dollar für unlesbare KI-Beweise zu verschleudern",
-      "link": "https://the-decoder.de/mathematiker-werfen-anthropic-vor-millionen-us-dollar-fuer-unlesbare-ki-beweise-zu-verschleudern/",
-      "published": "Thu, 24 Dec 2026 09:07:30 +0000",
       "source": "The Decoder"
     }
   ]

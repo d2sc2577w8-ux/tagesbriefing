@@ -1,41 +1,114 @@
 {
-  "updated_at": "2026-12-24T21:01:18.544325+00:00",
-  "sport": [],
+  "updated_at": "2026-12-25T11:56:36.433041+00:00",
+  "sport": [
+    {
+      "title": "Familie hilft Tigers-Stürmer – Ein Spiel als Zuschauer bringt für Schmutz die Wende",
+      "link": "https://www.srf.ch/sport/eishockey/national-league/familie-hilft-tigers-stuermer-ein-spiel-als-zuschauer-bringt-fuer-schmutz-die-wende",
+      "published": "Fri, 25 Dec 2026 09:01:12 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Quiz zum Spengler Cup – Sind Sie reif für den Turniersieg in Davos?",
+      "link": "https://www.srf.ch/sport/eishockey/spengler-cup/quiz-zum-spengler-cup-sind-sie-reif-fuer-den-turniersieg-in-davos",
+      "published": "Thu, 24 Dec 2026 15:33:10 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Start am Samstag – alle Infos – Schweizer Dominanz: Vorhang auf zum 98. Spengler Cup",
+      "link": "https://www.srf.ch/sport/eishockey/spengler-cup/start-am-samstag-alle-infos-schweizer-dominanz-vorhang-auf-zum-98-spengler-cup",
+      "published": "Thu, 24 Dec 2026 15:32:33 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Seit 1984 ohne Unterbruch Gast – Darum fehlt das Team Canada dieses Jahr am Spengler Cup",
+      "link": "https://www.srf.ch/sport/eishockey/spengler-cup/seit-1984-ohne-unterbruch-gast-darum-fehlt-das-team-canada-dieses-jahr-am-spengler-cup",
+      "published": "Thu, 24 Dec 2026 15:32:48 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "1. Station nach YB-Entlassung – Zurück im Trainerbusiness: Contini übernimmt den FC Aarau",
+      "link": "https://www.srf.ch/sport/fussball/challenge-league/1-station-nach-yb-entlassung-zurueck-im-trainerbusiness-contini-uebernimmt-den-fc-aarau",
+      "published": "Thu, 24 Dec 2026 16:41:04 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "News aus dem Tennis – Kein Comeback für Draper «Down Under»",
+      "link": "https://www.srf.ch/sport/tennis/news-aus-dem-tennis-kein-comeback-fuer-draper-down-under",
+      "published": "Fri, 25 Dec 2026 07:58:29 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "1. Station nach YB-Entlassung – Zurück im Trainerbusiness: Contini übernimmt den FC Aarau",
+      "link": "https://www.srf.ch/sport/fussball/challenge-league/1-station-nach-yb-entlassung-zurueck-im-trainerbusiness-contini-uebernimmt-den-fc-aarau",
+      "published": "Thu, 24 Dec 2026 16:41:04 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "9. FCB-Coach unter Degen weg – 89 Tage im Amt: Jokanovic steht für den ex aequo Minusrekord",
+      "link": "https://www.srf.ch/sport/fussball/super-league/9-fcb-coach-unter-degen-weg-89-tage-im-amt-jokanovic-steht-fuer-den-ex-aequo-minusrekord",
+      "published": "Thu, 24 Dec 2026 11:58:43 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Ohne Super-League-Erfolg – Basel trennt sich von Jokanovic",
+      "link": "https://www.srf.ch/sport/fussball/super-league/ohne-super-league-erfolg-basel-trennt-sich-von-jokanovic",
+      "published": "Wed, 23 Dec 2026 18:11:32 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Internationale Fussball-News – Fink übernimmt in Karlsruhe – 8 Jahre Haft für Promes",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-fink-uebernimmt-in-karlsruhe-8-jahre-haft-fuer-promes",
+      "published": "Wed, 23 Dec 2026 13:39:04 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "News aus der Super League – Beyer von Winterthur zurück zu Vaduz",
+      "link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-beyer-von-winterthur-zurueck-zu-vaduz",
+      "published": "Wed, 23 Dec 2026 11:16:03 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    },
+    {
+      "title": "Team der Stunde in Italien – Beflügeltes Lazio holt sich die «Supercoppa» gegen Inter",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/team-der-stunde-in-italien-befluegeltes-lazio-holt-sich-die-supercoppa-gegen-inter",
+      "published": "Wed, 23 Dec 2026 09:05:44 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
+    }
+  ],
   "gaming": [
     {
-      "title": "Harry Potter: Daniel Radcliffe spricht Klartext und schmettert ein Comeback ab",
-      "link": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/Daniel-Radcliffe-Comeback-1563240/",
-      "published": "Thu, 24 Dec 2026 17:00:00 +0100",
+      "title": "Harry Potter: Erste Fan-Reaktionen geben HBOs Entscheidung recht",
+      "link": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/hbo-serie-1563288/",
+      "published": "Fri, 25 Dec 2026 12:22:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Helldivers 2 enthüllt Roadmap für 2027 und erfüllt zwei langgehegte Spielerwünsche",
-      "link": "https://www.pcgames.de/Helldivers-2-Spiel-74479/News/Updates-2027-Roadmap-Weihnachtsgeschenke-1563267/",
-      "published": "Thu, 24 Dec 2026 16:30:00 +0100",
+      "title": "WoW Forever: Ein Geschenk per Post – und plötzlich ist der Account gesperrt",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-forever-geschenke-gebannt-1563238/",
+      "published": "Fri, 25 Dec 2026 12:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Crimson Desert als MMO? Entwickler arbeitet wohl an Mehrspieler-Fortsetzung",
-      "link": "https://www.pcgames.de/Crimson-Desert-Spiel-72378/News/Neues-MMORPG-Pearl-Abyss-Geheime-Spiele-1563265/",
-      "published": "Thu, 24 Dec 2026 16:00:00 +0100",
+      "title": "WoW: Blizzard greift durch – jetzt geht's auch den Housing-Addons an den Kragen",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-midnight-housing-addons-1563176/",
+      "published": "Fri, 25 Dec 2026 11:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "KI in der Gaming-Branche: Gears-Schöpfer packt aus, was euch viele Entwickler verschweigen",
-      "link": "https://www.pcgames.de/Branchen-News-Thema-230074/News/Gears-Schoepfer-KI-Spieleentwicklung-Geheimnis-1563261/",
-      "published": "Thu, 24 Dec 2026 15:30:00 +0100",
+      "title": "Star Wars: Wie die Spiele sich von den Filmen lösten und ihre eigenen Wege gingen",
+      "link": "https://www.pcgames.de/Star-Wars-Brands-25101/Specials/Spiele-Emanzipierung-Filme-Jedi-Helden-1559761/",
+      "published": "Fri, 25 Dec 2026 10:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Weihnachtsgeschenke für MMO-Fans: Wir verlosen ein prall gefülltes Final-Fantasy-14-Paket",
-      "link": "https://www.pcgames.de/Final-Fantasy-14-A-Realm-Reborn-Spiel-16140/News/Evercold-Gewinnspiel-Dawntrail-Collectors-Box-Goodys-1563235/",
-      "published": "Thu, 24 Dec 2026 15:00:00 +0100",
+      "title": "Mega-Test auf 16 Seiten: Grand Theft Auto 6 und mehr in der play5 01/27!",
+      "link": "https://www.pcgames.de/play5-Brands-276955/Specials/01-27-Grand-Theft-Auto-6-1561203/",
+      "published": "Fri, 25 Dec 2026 09:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Resident Evil Requiem: Capcom entfernt endlich größtes Dauerärgernis für PC-Spieler",
-      "link": "https://www.pcgames.de/Resident-Evil-Requiem-Spiel-75240/News/Capcom-Entfernt-Denuvo-Kopierschutz-1563259/",
-      "published": "Thu, 24 Dec 2026 14:30:00 +0100",
+      "title": "Amazon zieht New World den Stecker – Fans spendieren dem MMORPG kurzerhand eine neue Engine",
+      "link": "https://www.pcgames.de/New-World-Aeternum-Spiel-74821/News/Project-Azoth-NUWE-Fanprojekt-Unreal-Engine-5-1563204/",
+      "published": "Fri, 25 Dec 2026 09:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
