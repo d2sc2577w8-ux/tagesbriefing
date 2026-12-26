@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-25T21:06:51.469560+00:00",
+  "updated_at": "2026-12-26T11:26:38.869133+00:00",
   "politik": [
+    {
+      "title": "Rattenplage in der Schweiz? – Weshalb Menschen die Ausbreitung der Ratten beschleunigen",
+      "link": "https://www.srf.ch/news/schweiz/rattenplage-in-der-schweiz-weshalb-menschen-die-ausbreitung-der-ratten-beschleunigen",
+      "published": "Sat, 26 Dec 2026 10:10:53 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Unautorisiertes Pistenfahrzeug – Skilifte in Bosco Gurin TI vorläufig ausser Betrieb",
+      "link": "https://www.srf.ch/news/schweiz/unautorisiertes-pistenfahrzeug-skilifte-in-bosco-gurin-ti-vorlaeufig-ausser-betrieb",
+      "published": "Sat, 26 Dec 2026 09:30:42 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
     {
       "title": "Heimlich filmende Brillen – «Mittlerweile sind Millionen Smart Glasses im Umlauf»",
       "link": "https://www.srf.ch/news/schweiz/heimlich-filmende-brillen-mittlerweile-sind-millionen-smart-glasses-im-umlauf",
@@ -14,71 +26,59 @@
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Wildwest bei E-Bikes – Fatbikes aus dem Internet: zu schnell, zu gefährlich",
-      "link": "https://www.srf.ch/news/dialog/wildwest-bei-e-bikes-fatbikes-aus-dem-internet-zu-schnell-zu-gefaehrlich",
-      "published": "Fri, 25 Dec 2026 15:04:06 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Innovation und Forschung – Schweizer Innovationen: Von Mikrobots bis Flugtreibstoff",
-      "link": "https://www.srf.ch/news/dialog/innovation-und-forschung-schweizer-innovationen-von-mikrobots-bis-flugtreibstoff",
-      "published": "Fri, 25 Dec 2026 10:46:59 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "EU: Sorgenvoller Blick auf viele Wahlen",
-      "link": "https://www.tagesschau.de/ausland/europa/eu-wahlen-2027-100.html",
-      "published": "Fri, 25 Dec 2026 20:21:23 +0100",
+      "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
+      "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
+      "published": "Sat, 26 Dec 2026 11:47:25 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Charles' Weihnachtsansprache: Das Verbindende nicht aus den Augen verlieren",
-      "link": "https://www.tagesschau.de/ausland/europa/charles-ansprache-106.html",
-      "published": "Fri, 25 Dec 2026 19:41:30 +0100",
+      "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
+      "link": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
+      "published": "Sat, 26 Dec 2026 10:03:27 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Finnischer Grenzschutz: \"Es handelt sich um einen russischen Marschflugkörper\"",
-      "link": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html",
-      "published": "Fri, 25 Dec 2026 19:09:04 +0100",
+      "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+      "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
+      "published": "Sat, 26 Dec 2026 09:38:19 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Kirchen rufen zu mehr Mitgefühl auf",
-      "link": "https://www.tagesschau.de/inland/weihnachtsbotschaften-kirchen-100.html",
-      "published": "Fri, 25 Dec 2026 17:02:39 +0100",
+      "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+      "link": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+      "published": "Sat, 26 Dec 2026 08:49:44 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
     {
-      "title": "FlashCUA ist eine schnelle Open-Source-Alternative zu OpenAIs Skydive",
-      "link": "https://the-decoder.de/flashcua-ist-eine-schnelle-open-source-alternative-zu-openais-skydive/",
-      "published": "Fri, 25 Dec 2026 19:06:47 +0000",
+      "title": "Studie warnt: Diskutiert eure Gesundheitsprobleme nicht zu hartnäckig mit ChatGPT und Co.",
+      "link": "https://the-decoder.de/studie-warnt-diskutiert-eure-gesundheitsprobleme-nicht-zu-hartnaeckig-mit-chatgpt-und-co/",
+      "published": "Sat, 26 Dec 2026 11:19:24 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "Nvidia veröffentlicht Open Source KI-Tool, das realistische 3D-Videos direkt aus Programmcode erzeugt",
-      "link": "https://the-decoder.de/nvidia-veroeffentlicht-open-source-ki-tool-das-realistische-3d-videos-direkt-aus-programmcode-erzeugt/",
-      "published": "Fri, 25 Dec 2026 18:27:28 +0000",
+      "title": "Alibabas KI-Musikmodell HappyShrimp 2.0 soll Singstimmen samt Akzent kopieren",
+      "link": "https://the-decoder.de/alibabas-ki-musikmodell-happyshrimp-2-0-soll-singstimmen-samt-akzent-kopieren/",
+      "published": "Sat, 26 Dec 2026 10:19:36 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "Datenschutz geht vor: Niederlande verbieten Metas KI-Kamerabrille",
-      "link": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/",
-      "published": "Fri, 25 Dec 2026 14:25:23 +0000",
+      "title": "Mehr als 100.000 erfundene Quellen: KI-Halluzinationen fluten die Wissenschaft",
+      "link": "https://the-decoder.de/mehr-als-100-000-erfundene-quellen-ki-halluzinationen-fluten-die-wissenschaft/",
+      "published": "Sat, 26 Dec 2026 10:12:25 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "ChatGPT als Suchmaschine: OpenAI erklärt, wie eure persönlichen Inhalte euer Suchergebnis bestimmen",
-      "link": "https://the-decoder.de/chatgpt-als-suchmaschine-openai-erklaert-wie-eure-persoenlichen-inhalte-euer-suchergebnis-bestimmen/",
-      "published": "Fri, 25 Dec 2026 14:05:20 +0000",
+      "title": "Tencents Open-Weight-Modell Hy4.1 Flash soll Büroarbeit viel günstiger erledigen als Deepseek",
+      "link": "https://the-decoder.de/tencents-open-weight-modell-hy4-1-flash-soll-bueroarbeit-viel-guenstiger-erledigen-als-deepseek/",
+      "published": "Sat, 26 Dec 2026 09:48:43 +0000",
       "source": "The Decoder"
     },
     {
-      "title": "Nach dem Meeting müssen Menschen der KI noch erklären, was zu tun ist",
-      "link": "https://the-decoder.de/nach-dem-meeting-muessen-menschen-der-ki-noch-erklaeren-was-zu-tun-ist/",
-      "published": "Fri, 25 Dec 2026 10:15:53 +0000",
+      "title": "Mistrals aktuelle Modelle programmieren nach Harness-Update deutlich besser",
+      "link": "https://the-decoder.de/mistrals-aktuelle-modelle-programmieren-nach-harness-update-deutlich-besser/",
+      "published": "Sat, 26 Dec 2026 09:34:13 +0000",
       "source": "The Decoder"
     }
   ]
