@@ -1,6 +1,30 @@
 {
-  "updated_at": "2026-12-29T00:26:56.073533+00:00",
+  "updated_at": "2026-12-29T13:18:42.045855+00:00",
   "sport": [
+    {
+      "title": "Super-G in Bormio – Haaser feiert den Sieg – aber drei Schweizer sind auf dem Podest",
+      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/super-g-in-bormio-haaser-feiert-den-sieg-aber-drei-schweizer-sind-auf-dem-podest",
+      "published": "Tue, 29 Dec 2026 12:54:11 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Überraschend auf das Podest – Hächler: «Davon träumt jeder Skirennfahrer»",
+      "link": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/ueberraschend-auf-das-podest-haechler-davon-traeumt-jeder-skirennfahrer",
+      "published": "Tue, 29 Dec 2026 13:54:24 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Florida gewinnt 3:2 n.V. – Josi trifft, aber am Ende jubelt Schmid",
+      "link": "https://www.srf.ch/sport/eishockey/nhl/florida-gewinnt-3-2-n-v-josi-trifft-aber-am-ende-jubelt-schmid",
+      "published": "Tue, 29 Dec 2026 07:33:19 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Darts-WM in London – Das Feld lichtet sich weiter: Auch van Veen früh gescheitert",
+      "link": "https://www.srf.ch/sport/mehr-sport/darts-wm-in-london-das-feld-lichtet-sich-weiter-auch-van-veen-frueh-gescheitert",
+      "published": "Tue, 29 Dec 2026 08:44:34 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
     {
       "title": "Spengler Cup: Gruppe Cattini – Davos zeigt sich verbessert, verliert aber erneut",
       "link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-cattini-davos-zeigt-sich-verbessert-verliert-aber-erneut",
@@ -11,30 +35,6 @@
       "title": "Spengler Cup: Gruppe Torriani – Die Tigers stehen dank Sieg gegen Ilves im Halbfinal",
       "link": "https://www.srf.ch/sport/eishockey/spengler-cup/spengler-cup-gruppe-torriani-die-tigers-stehen-dank-sieg-gegen-ilves-im-halbfinal",
       "published": "Mon, 28 Dec 2026 22:32:01 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Kanadier am Spengler Cup – Langnau ehrt Klub-Legende Elik mit einer grossen Geste",
-      "link": "https://www.srf.ch/sport/eishockey/spengler-cup/kanadier-am-spengler-cup-langnau-ehrt-klub-legende-elik-mit-einer-grossen-geste",
-      "published": "Mon, 28 Dec 2026 18:32:31 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Auftakt Vierschanzentournee – Schweizer Duell in Oberstdorf",
-      "link": "https://www.srf.ch/sport/mehr-sport/skispringen/auftakt-vierschanzentournee-schweizer-duell-in-oberstdorf",
-      "published": "Mon, 28 Dec 2026 19:52:07 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Erste Tournee der Frauen – Arnet verpasst Qualifikation – Kvandal schreibt Geschichte",
-      "link": "https://www.srf.ch/sport/mehr-sport/skispringen/erste-tournee-der-frauen-arnet-verpasst-qualifikation-kvandal-schreibt-geschichte",
-      "published": "Mon, 28 Dec 2026 19:19:42 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Mit einem Schweizer Sextett – Vierschanzentournee: Alles Wissenswerte zur 75. Ausgabe",
-      "link": "https://www.srf.ch/sport/mehr-sport/skispringen/mit-einem-schweizer-sextett-vierschanzentournee-alles-wissenswerte-zur-75-ausgabe",
-      "published": "Sun, 27 Dec 2026 12:17:05 +0100",
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
@@ -76,39 +76,39 @@
   ],
   "gaming": [
     {
-      "title": "Avengers: Doomsday lässt eine Frage offen – ausgerechnet LEGO liefert die Antwort",
-      "link": "https://www.pcgames.de/Marvel-Firma-85560/News/Avengers-doomsday-1563416/",
-      "published": "Mon, 28 Dec 2026 19:00:00 +0100",
+      "title": "Harry Potter: \"Viel Mitgefühl\" - der neue Gilderoy Lockhardt äußert sich erstmals über JK Rowling",
+      "link": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/gilderory-jon-snow-jk-rowling-1563455/",
+      "published": "Tue, 29 Dec 2026 14:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Retroid Pocket Flip 3 weckt Erinnerungen an früher – und bringt ordentlich Power mit",
-      "link": "https://www.pcgames.de/PCG-Retro-Thema-284157/News/Retroid-Pocket-Flip-3-1563409/",
-      "published": "Mon, 28 Dec 2026 18:00:00 +0100",
+      "title": "James Bond in MTG? Nach Star Wars könnte sich 007 die Ehre geben",
+      "link": "https://www.pcgames.de/Magic-The-Gathering-Brands-130680/News/MTG-Spion-Set-Geruechte-1563436/",
+      "published": "Tue, 29 Dec 2026 13:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Epic Games Store verschenkt den Horror-Klassiker Alien Isolation",
-      "link": "https://www.pcgames.de/Epic-Games-Store-Software-269112/News/Alien-Isolation-das-neue-Gratis-Spiel-1563420/",
-      "published": "Mon, 28 Dec 2026 17:45:00 +0100",
+      "title": "Avengers Doomsday: Deadpool sollte gegen viel mehr Marvel-Helden kämpfen - doch die Szenen fehlen",
+      "link": "https://www.pcgames.de/Marvel-Cinematic-Universe-MCU-Brands-266313/News/Avengers-Doomsday-Gestrichene-Szenen-Deadpool-Doctor-Strange-Leak-1563446/",
+      "published": "Tue, 29 Dec 2026 12:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Über 500.000 Wunschlisten bei Steam: Dieses Survival-Spiel macht euch selbst zum Zombie",
-      "link": "https://www.pcgames.de/Spiele-Thema-239104/News/Survivalspiel-Zeverland-Early-Access-Termin-1563412/",
-      "published": "Mon, 28 Dec 2026 17:15:00 +0100",
+      "title": "GTA 6: Neuer Geld-Glitch macht euch mit nur zwei Hotdogs steinreich",
+      "link": "https://www.pcgames.de/GTA-6-Spiel-55239/News/Geld-Glitch-Dollar-Geld-verdienen-schnell-Hotdogs-1563440/",
+      "published": "Tue, 29 Dec 2026 12:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "WoW-Spieler lieben Forever – und entdecken dabei die Stärken von Retail",
-      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/wow-forever-retail-midnight-1563394/",
-      "published": "Mon, 28 Dec 2026 17:00:00 +0100",
+      "title": "WoW: In Patch 12.2 wird aus einer alten Volksfähigkeit ein echter Hingucker",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Midnight-Astalor-Questreihe-Volksfaehigkeit-1563433/",
+      "published": "Tue, 29 Dec 2026 11:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Harry Potter Serie: Mehr Zuspruch von Zuschauern, weniger von Kritikern",
-      "link": "https://www.pcgames.de/Harry-Potter-Brands-23301/News/HBO-Serie-Wertungen-Kritiker-Zuschauer-1563404/",
-      "published": "Mon, 28 Dec 2026 16:30:00 +0100",
+      "title": "WoW Forever: Eine Klasse muss ständig fürs Kämpfen bezahlen und hat langsam genug davon",
+      "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-Jaeger-Goldkosten-Pfeile-Koecher-Cataclysm-1563411/",
+      "published": "Tue, 29 Dec 2026 11:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
