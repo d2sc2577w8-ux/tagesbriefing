@@ -1,56 +1,74 @@
 {
-  "updated_at": "2026-12-29T13:18:39.619202+00:00",
+  "updated_at": "2026-12-29T22:00:11.147971+00:00",
   "politik": [
     {
-      "title": "Gewinner des Klimawandels – Fisch des Jahres 2027: Der Wels erobert Schweizer Gewässer",
-      "link": "https://www.srf.ch/news/schweiz/gewinner-des-klimawandels-fisch-des-jahres-2027-der-wels-erobert-schweizer-gewaesser",
-      "published": "Tue, 29 Dec 2026 13:36:36 +0100",
+      "title": "Börsenranking 2026 – Die Schweiz ist mit 3 Konzernen in den Top 100 vertreten",
+      "link": "https://www.srf.ch/news/wirtschaft/boersenranking-2026-die-schweiz-ist-mit-3-konzernen-in-den-top-100-vertreten",
+      "published": "Tue, 29 Dec 2026 21:05:32 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Grossandrang in den Bergen – Putzstress statt Festtagsruhe in den Ferienorten",
-      "link": "https://www.srf.ch/news/dialog/grossandrang-in-den-bergen-putzstress-statt-festtagsruhe-in-den-ferienorten",
-      "published": "Tue, 29 Dec 2026 12:59:41 +0100",
+      "title": "Rückblick auf 2026 – Die SVP ist die grosse Gewinnerin bei den kantonalen Wahlen",
+      "link": "https://www.srf.ch/news/schweiz/rueckblick-auf-2026-die-svp-ist-die-grosse-gewinnerin-bei-den-kantonalen-wahlen",
+      "published": "Tue, 29 Dec 2026 20:12:27 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Weihnachtsstress – Post verarbeitet im Weihnachtsgeschäft 38 Millionen Pakete",
-      "link": "https://www.srf.ch/news/schweiz/weihnachtsstress-post-verarbeitet-im-weihnachtsgeschaeft-38-millionen-pakete",
-      "published": "Tue, 29 Dec 2026 12:40:39 +0100",
+      "title": "Drohung per Telefon – Eisfeld in Lachen SZ nach Bombendrohung vorübergehend gesperrt",
+      "link": "https://www.srf.ch/news/schweiz/drohung-per-telefon-eisfeld-in-lachen-sz-nach-bombendrohung-voruebergehend-gesperrt",
+      "published": "Tue, 29 Dec 2026 18:40:21 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Leben nach dem Rücktritt – Und plötzlich steht kein tägliches Training mehr an",
-      "link": "https://www.srf.ch/news/schweiz/leben-nach-dem-ruecktritt-und-ploetzlich-steht-kein-taegliches-training-mehr-an",
-      "published": "Tue, 29 Dec 2026 08:44:25 +0100",
+      "title": "Anonymes Sextreffen – Kritik an Berner Behörden nach HIV-Zeugenaufruf",
+      "link": "https://www.srf.ch/news/schweiz/anonymes-sextreffen-kritik-an-berner-behoerden-nach-hiv-zeugenaufruf",
+      "published": "Tue, 29 Dec 2026 17:58:26 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-      "published": "Tue, 29 Dec 2026 13:22:59 +0100",
+      "title": "Erfolgreicher Außeneinsatz: ISS-Astronauten reparieren Kühlpumpe",
+      "link": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html",
+      "published": "Tue, 29 Dec 2026 21:35:10 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Ukraine und Russland vereinbaren weiteren Gefangenenaustausch",
-      "link": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html",
-      "published": "Tue, 29 Dec 2026 12:59:20 +0100",
+      "title": "Angriff auf Kuba bringt USA im UN-Sicherheitsrat scharfe Kritik ein",
+      "link": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html",
+      "published": "Tue, 29 Dec 2026 21:24:21 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Zwischen Rekordzahlen und Reformen: Wie steht es um den Schutz von Frauen?",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/gewalt-gegen-frauen-schutz-100.html",
-      "published": "Tue, 29 Dec 2026 12:42:00 +0100",
+      "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
+      "link": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
+      "published": "Tue, 29 Dec 2026 21:23:20 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Erfolge im All und beim Kampf gegen Krebs: Wissenschaftliche Highlights 2026",
-      "link": "https://www.tagesschau.de/wissen/jahresrueckblick-wissenschaft-2026-100.html",
-      "published": "Tue, 29 Dec 2026 11:21:51 +0100",
+      "title": "Altersarmut trotz Arbeit: Was läuft bei der Rente falsch?",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html",
+      "published": "Tue, 29 Dec 2026 19:25:24 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
+    {
+      "title": "Langlands-Programm: Anonyme Person veröffentlicht möglichen KI-Beweis für die \"große vereinheitlichte Theorie der Mathematik\"",
+      "link": "https://the-decoder.de/langlands-programm-anonyme-person-veroeffentlicht-moeglichen-ki-beweis-fuer-die-grosse-vereinheitlichte-theorie-der-mathematik/",
+      "published": "Tue, 29 Dec 2026 18:56:07 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Google-Hack: Angreifer stiehlt Code von zwei Gemini-KI-Modellen",
+      "link": "https://the-decoder.de/google-hack-angreifer-stiehlt-code-von-zwei-gemini-ki-modellen/",
+      "published": "Tue, 29 Dec 2026 17:29:23 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Verdeckte Datensammlung in Claude: Anthropic entschuldigt sich und löscht Nutzerdaten",
+      "link": "https://the-decoder.de/verdeckte-datensammlung-in-claude-anthropic-entschuldigt-sich-und-loescht-nutzerdaten/",
+      "published": "Tue, 29 Dec 2026 13:44:07 +0000",
+      "source": "The Decoder"
+    },
     {
       "title": "Umsatz statt Nutzerwachstum: OpenAI schaltet vor dem geplanten Börsengang auf Effizienzkurs",
       "link": "https://the-decoder.de/umsatz-statt-nutzerwachstum-openai-schaltet-vor-dem-geplanten-boersengang-auf-effizienzkurs/",
@@ -61,24 +79,6 @@
       "title": "Amazons Gesundheits-KI \"Health AI\" verrät im Test potenzielle Lücken im eigenen Code",
       "link": "https://the-decoder.de/amazons-gesundheits-ki-health-ai-verraet-im-test-potenzielle-luecken-im-eigenen-code/",
       "published": "Tue, 29 Dec 2026 09:53:39 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Selbstorganisierte KI-Agenten programmieren in Microsoft-Tests besser und günstiger als feste Agenten-Teams",
-      "link": "https://the-decoder.de/selbstorganisierte-ki-agenten-programmieren-in-microsoft-tests-besser-und-guenstiger-als-feste-agenten-teams/",
-      "published": "Tue, 29 Dec 2026 09:32:13 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Codex Cloud: OpenAI bringt interaktive Live-Vorschau für iPhone- und iPad-Apps in den Browser",
-      "link": "https://the-decoder.de/codex-cloud-openai-bringt-interaktive-live-vorschau-fuer-iphone-und-ipad-apps-in-den-browser67495-2/",
-      "published": "Tue, 29 Dec 2026 09:22:14 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Neuer Benchmark zeigt, dass genaue Prompts fürs KI-Coding weiter wichtig sind",
-      "link": "https://the-decoder.de/neuer-benchmark-zeigt-dass-genaue-prompts-fuers-ki-coding-weiter-wichtig-sind/",
-      "published": "Mon, 28 Dec 2026 18:11:12 +0000",
       "source": "The Decoder"
     }
   ]
