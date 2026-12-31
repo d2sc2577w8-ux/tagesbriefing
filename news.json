@@ -1,56 +1,74 @@
 {
-  "updated_at": "2026-12-30T21:48:22.104369+00:00",
+  "updated_at": "2026-12-31T12:52:51.119196+00:00",
   "politik": [
     {
-      "title": "Premiere im Skispringen – Wieso Frauen erst jetzt an der Vierschanzentournee teilnehmen",
-      "link": "https://www.srf.ch/news/schweiz/premiere-im-skispringen-wieso-frauen-erst-jetzt-an-der-vierschanzentournee-teilnehmen",
-      "published": "Wed, 30 Dec 2026 21:21:42 +0100",
+      "title": "Silvesterticker – Neuseeland und Kiribati haben bereits 2027 begrüsst",
+      "link": "https://www.srf.ch/news/schweiz/silvesterticker-neuseeland-und-kiribati-haben-bereits-2027-begruesst",
+      "published": "Thu, 31 Dec 2026 12:56:26 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Nach Cyberangriff – Mobiliar ruft ihre Kunden zur Vorsicht auf",
-      "link": "https://www.srf.ch/news/wirtschaft/nach-cyberangriff-mobiliar-ruft-ihre-kunden-zur-vorsicht-auf",
-      "published": "Wed, 30 Dec 2026 20:11:06 +0100",
+      "title": "Fall Donzallaz/van de Graaf – Bundesgericht hebt eigenes Urteil wegen Richter-Beziehung auf",
+      "link": "https://www.srf.ch/news/schweiz/fall-donzallaz-van-de-graaf-bundesgericht-hebt-eigenes-urteil-wegen-richter-beziehung-auf",
+      "published": "Thu, 31 Dec 2026 12:04:45 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Schweizer Diplomatie – Nach US-Angriff auf Kuba: Die Schweiz wäre zur Vermittlung bereit",
-      "link": "https://www.srf.ch/news/schweiz/schweizer-diplomatie-nach-us-angriff-auf-kuba-die-schweiz-waere-zur-vermittlung-bereit",
-      "published": "Wed, 30 Dec 2026 16:16:29 +0100",
+      "title": "Bundesratsfoto 2027 – Landesregierung posiert auf der Bahnkarte der Schweiz",
+      "link": "https://www.srf.ch/news/schweiz/bundesratsfoto-2027-landesregierung-posiert-auf-der-bahnkarte-der-schweiz",
+      "published": "Thu, 31 Dec 2026 12:00:27 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Ansturm auf die Skigebiete – Stau statt Skispass: Gstaad zieht die Notbremse",
-      "link": "https://www.srf.ch/news/schweiz/ansturm-auf-die-skigebiete-stau-statt-skispass-gstaad-zieht-die-notbremse",
-      "published": "Wed, 30 Dec 2026 14:23:33 +0100",
+      "title": "Jahresrückblick 2026 – Aargau bis Zürich: Diese Geschichten prägten 2026 Ihren Kanton",
+      "link": "https://www.srf.ch/news/schweiz/jahresrueckblick-2026-aargau-bis-zuerich-diese-geschichten-praegten-2026-ihren-kanton",
+      "published": "Thu, 31 Dec 2026 11:49:40 +0100",
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
-      "link": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
-      "published": "Wed, 30 Dec 2026 22:17:57 +0100",
+      "title": "Mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+      "link": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+      "published": "Thu, 31 Dec 2026 13:14:09 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
-      "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
-      "published": "Wed, 30 Dec 2026 19:37:32 +0100",
+      "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
+      "published": "Thu, 31 Dec 2026 12:56:44 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
-      "link": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
-      "published": "Wed, 30 Dec 2026 19:35:56 +0100",
+      "title": "Schwer statt spritzig: Wie der Klimawandel den Sekt gefährdet",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/klimawandel-folgen-sekt-100.html",
+      "published": "Thu, 31 Dec 2026 12:55:13 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Schauspielerin Gudrun Ritter im Alter von 90 Jahren gestorben",
-      "link": "https://www.tagesschau.de/kultur/gudrun-ritter-gestorben-100.html",
-      "published": "Wed, 30 Dec 2026 19:32:46 +0100",
+      "title": "Ukraine-Krieg: Größter Gefangenenaustausch abgeschlossen",
+      "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html",
+      "published": "Thu, 31 Dec 2026 12:11:31 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
+    {
+      "title": "KI-Text-Detektor Pangram wechselt mit nur einer Wortänderung von 100 Prozent KI auf 100 Prozent Mensch",
+      "link": "https://the-decoder.de/ki-text-detektor-pangram-wechselt-mit-nur-einer-wortaenderung-von-100-prozent-ki-auf-100-prozent-mensch/",
+      "published": "Thu, 31 Dec 2026 11:59:29 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Anthropic wehrt KI-Hackerangriff ab: CEO Dario Amodei will Sicherheit zur \"obersten Priorität\" machen",
+      "link": "https://the-decoder.de/anthropic-wehrt-ki-hackerangriff-ab-ceo-dario-amodei-will-sicherheit-zur-obersten-prioritaet-machen/",
+      "published": "Thu, 31 Dec 2026 10:55:55 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "US-Behörden warnen erneut vor Risiken bei gängiger Internet-Verschlüsselung und drängen auf schnellen Wechsel",
+      "link": "https://the-decoder.de/us-behoerden-warnen-erneut-vor-risiken-bei-gaengiger-internet-verschluesselung-und-draengen-auf-schnellen-wechsel/",
+      "published": "Thu, 31 Dec 2026 09:21:57 +0000",
+      "source": "The Decoder"
+    },
     {
       "title": "Medizin-Fachjournal macht KI-Prüfung zum festen Bestandteil des Peer-Review-Prozesses",
       "link": "https://the-decoder.de/medizin-fachjournal-macht-ki-pruefung-zum-festen-bestandteil-des-peer-review-prozesses/",
@@ -61,24 +79,6 @@
       "title": "Elon Musks KI-Firma SpaceXSI trainierte Grok heimlich mit Claude-Antworten",
       "link": "https://the-decoder.de/elon-musks-ki-firma-spacexsi-trainierte-grok-heimlich-mit-claude-antworten/",
       "published": "Wed, 30 Dec 2026 17:25:15 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "KI-Spam: Südkorea reagiert mit Notfall-Leitlinien auf KI-Agenten-Anrufe",
-      "link": "https://the-decoder.de/ki-spam-suedkorea-reagiert-mit-notfall-leitlinien-auf-ki-agenten-anrufe/",
-      "published": "Wed, 30 Dec 2026 15:59:56 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Seedworld: Neues KI-Modell von Bytedance verwandelt flache Bilder in begehbare Räume",
-      "link": "https://the-decoder.de/seedworld-neues-ki-modell-von-bytedance-verwandelt-flache-bilder-in-begehbare-raeume/",
-      "published": "Wed, 30 Dec 2026 14:18:24 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Alibaba stellt Qwen-Image-3.5 vor: Bildbearbeitung soll auch nach hunderten Schritten stabil bleiben",
-      "link": "https://the-decoder.de/alibaba-stellt-qwen-image-3-5-vor-bildbearbeitung-soll-auch-nach-hunderten-schritten-stabil-bleiben/",
-      "published": "Wed, 30 Dec 2026 12:51:54 +0000",
       "source": "The Decoder"
     }
   ]
