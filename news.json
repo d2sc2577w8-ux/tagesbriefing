@@ -1,6 +1,24 @@
 {
-  "updated_at": "2027-01-01T21:57:43.267057+00:00",
+  "updated_at": "2027-01-02T11:57:23.695619+00:00",
   "politik": [
+    {
+      "title": "Solidarität unter Gemeinden – Hallenbäder sind teuer – gemeinsam gehts besser",
+      "link": "https://www.srf.ch/news/schweiz/solidaritaet-unter-gemeinden-hallenbaeder-sind-teuer-gemeinsam-gehts-besser",
+      "published": "Sat, 02 Jan 2027 07:10:07 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Wolfsabschüsse – Schiesst die Schweiz zu viele Wölfe ab?",
+      "link": "https://www.srf.ch/news/schweiz/wolfsabschuesse-schiesst-die-schweiz-zu-viele-woelfe-ab",
+      "published": "Sat, 02 Jan 2027 07:08:24 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
+    {
+      "title": "Phosphor und kaum Sauerstoff – Der Zugersee soll belüftet werden – die Umsetzung stockt",
+      "link": "https://www.srf.ch/news/schweiz/phosphor-und-kaum-sauerstoff-der-zugersee-soll-belueftet-werden-die-umsetzung-stockt",
+      "published": "Sat, 02 Jan 2027 07:00:05 +0100",
+      "source": "Schweiz – News aus dem Inland – SRF"
+    },
     {
       "title": "Ein Jahr nach Brandkatastrophe – Crans-Montana: Zwischen Trauer und touristischem Alltag",
       "link": "https://www.srf.ch/news/schweiz/ein-jahr-nach-brandkatastrophe-crans-montana-zwischen-trauer-und-touristischem-alltag",
@@ -8,49 +26,49 @@
       "source": "Schweiz – News aus dem Inland – SRF"
     },
     {
-      "title": "Lutry nach der Brandnacht – «Auf ein solches Ereignis kann sich niemand vorbereiten»",
-      "link": "https://www.srf.ch/news/schweiz/lutry-nach-der-brandnacht-auf-ein-solches-ereignis-kann-sich-niemand-vorbereiten",
-      "published": "Fri, 01 Jan 2027 19:00:25 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Erste Böenspitzen von 150 km/h – Sturmtief «Eric»: Strassensperrungen und Stromausfälle",
-      "link": "https://www.srf.ch/news/schweiz/erste-boeenspitzen-von-150-km-h-sturmtief-eric-strassensperrungen-und-stromausfaelle",
-      "published": "Fri, 01 Jan 2027 22:04:17 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Schwere Lungenentzündung – Christoph Blocher meldet sich aus Rehaklinik zurück",
-      "link": "https://www.srf.ch/news/schweiz/schwere-lungenentzuendung-christoph-blocher-meldet-sich-aus-rehaklinik-zurueck",
-      "published": "Fri, 01 Jan 2027 15:44:31 +0100",
-      "source": "Schweiz – News aus dem Inland – SRF"
-    },
-    {
-      "title": "Vor Fraktionsklausur in Seeon: CSU will nur E-Autos aus der EU fördern",
-      "link": "https://www.tagesschau.de/inland/innenpolitik/csu-e-autos-100.html",
-      "published": "Fri, 01 Jan 2027 20:41:36 +0100",
+      "title": "Nahost-Expertin Scheller zu Angriffen auf Iran: \"Keine klaren Ziele formuliert\"",
+      "link": "https://www.tagesschau.de/ausland/asien/angriffe-iran-interview-scheller-100.html",
+      "published": "Sat, 02 Jan 2027 11:57:38 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
-      "link": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
-      "published": "Fri, 01 Jan 2027 20:52:14 +0100",
+      "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+      "link": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html",
+      "published": "Sat, 02 Jan 2027 12:49:21 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Debatte über Böllerverbot auch zu Neujahr",
-      "link": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
-      "published": "Fri, 01 Jan 2027 18:38:20 +0100",
+      "title": "Unwetter im Süden - Schwerer Sturm und Schnee zu Jahresbeginn",
+      "link": "https://www.tagesschau.de/wetter/deutschland/unwetter-schnee-sueddeutschland-100.html",
+      "published": "Sat, 02 Jan 2027 11:02:22 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     },
     {
-      "title": "Gedenken ein Jahr nach Brandkatastrophe von Crans-Montana",
-      "link": "https://www.tagesschau.de/ausland/europa/crans-montana-gedenken-104.html",
-      "published": "Fri, 01 Jan 2027 18:45:53 +0100",
+      "title": "Preisdeckel statt \"Tankrabatt\" - Koalitionspolitiker dämpfen Erwartungen",
+      "link": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreisdeckel-tanken-wirkung-100.html",
+      "published": "Sat, 02 Jan 2027 10:05:07 +0100",
       "source": "tagesschau.de - Die Nachrichten der ARD"
     }
   ],
   "ki": [
+    {
+      "title": "Weil Entwickler zu viel abnicken, überwacht Google KI-Agenten automatisch mit festen Regeln",
+      "link": "https://the-decoder.de/weil-entwickler-zu-viel-abnicken-kontrolliert-google-ki-agenten-automatisch-per-regeln/",
+      "published": "Sat, 02 Jan 2027 11:31:11 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Chinas KI-Gesetzentwurf soll Haftung von Open-Source-Entwicklern begrenzen",
+      "link": "https://the-decoder.de/chinas-ki-gesetzentwurf-soll-haftung-von-open-source-entwicklern-begrenzen/",
+      "published": "Sat, 02 Jan 2027 11:04:22 +0000",
+      "source": "The Decoder"
+    },
+    {
+      "title": "Warum Künstliche Intelligenz laut einem Google-Deepmind-Forscher nicht nach der Weltherrschaft strebt",
+      "link": "https://the-decoder.de/warum-kuenstliche-intelligenz-laut-einem-google-deepmind-forscher-nicht-nach-der-weltherrschaft-strebt/",
+      "published": "Sat, 02 Jan 2027 09:09:41 +0000",
+      "source": "The Decoder"
+    },
     {
       "title": "Merry Hackmas: Welle von Cyberangriffen trifft Behörden, Kliniken und Unternehmen weltweit",
       "link": "https://the-decoder.de/merry-hackmas-welle-von-cyberangriffen-trifft-behoerden-kliniken-und-unternehmen-weltweit/",
@@ -61,24 +79,6 @@
       "title": "4 Personen, 60 Tage, unter 8 Millionen Dollar: River-1-Base soll mit hoher Trainingseffizienz Open-Source-KI fördern",
       "link": "https://the-decoder.de/4-personen-60-tage-unter-8-millionen-dollar-river-1-base-soll-mit-hoher-trainingseffizienz-open-source-ki-foerdern/",
       "published": "Fri, 01 Jan 2027 14:36:32 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Grok 5 startet in die Beta: Großer Leistungssprung, doch OpenAI und Anthropic bleiben vorn",
-      "link": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/",
-      "published": "Fri, 01 Jan 2027 12:43:51 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Datenschutz-Schalter ohne Wirkung: OpenAIs Desktop-App lud lokale Code-Dateien im Hintergrund hoch",
-      "link": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
-      "published": "Fri, 01 Jan 2027 08:20:47 +0000",
-      "source": "The Decoder"
-    },
-    {
-      "title": "Anthropic räumt zweiten Daten-Leak bei Claude ab Sommer 2024 ein",
-      "link": "https://the-decoder.de/anthropic-raeumt-zweiten-daten-leak-bei-claude-ab-sommer-2024-ein/",
-      "published": "Fri, 01 Jan 2027 07:44:11 +0000",
       "source": "The Decoder"
     }
   ]

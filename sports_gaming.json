@@ -1,6 +1,36 @@
 {
-  "updated_at": "2027-01-01T21:57:45.778980+00:00",
+  "updated_at": "2027-01-02T11:57:24.968383+00:00",
   "sport": [
+    {
+      "title": "Tour de Ski: 2. Etappe – Svahn schlägt im Massenstart zurück – Weber ausserhalb der Top 20",
+      "link": "https://www.srf.ch/sport/mehr-sport/langlauf/tour-de-ski-2-etappe-svahn-schlaegt-im-massenstart-zurueck-weber-ausserhalb-der-top-20",
+      "published": "Sat, 02 Jan 2027 11:39:42 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Darts-WM in London – Engländer im «Ally Pally» unter sich",
+      "link": "https://www.srf.ch/sport/mehr-sport/darts-wm-in-london-englaender-im-ally-pally-unter-sich",
+      "published": "Sat, 02 Jan 2027 10:02:28 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "NHL in der Nacht auf Samstag – Predators ringen Panthers nieder – Devils verlieren weiter",
+      "link": "https://www.srf.ch/sport/eishockey/nhl/nhl-in-der-nacht-auf-samstag-predators-ringen-panthers-nieder-devils-verlieren-weiter",
+      "published": "Sat, 02 Jan 2027 07:42:42 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "United Cup in Australien – Die Schweiz wendet das Blatt gegen Polen",
+      "link": "https://www.srf.ch/sport/tennis/tennis-allgemein/united-cup-in-australien-die-schweiz-wendet-das-blatt-gegen-polen",
+      "published": "Fri, 01 Jan 2027 17:45:30 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
+    {
+      "title": "Sports Awards 2026 – 6 Auszeichnungen werden vergeben – das sind die Nominierten",
+      "link": "https://www.srf.ch/sport/mehr-sport/sports-awards/sports-awards-2026-6-auszeichnungen-werden-vergeben-das-sind-die-nominierten",
+      "published": "Sat, 02 Jan 2027 09:18:36 +0100",
+      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+    },
     {
       "title": "Abbruch nach 1. Durchgang – Vom Winde verweht: Deschwanden siegt beim Neujahrsspringen",
       "link": "https://www.srf.ch/sport/mehr-sport/skispringen/abbruch-nach-1-durchgang-vom-winde-verweht-deschwanden-siegt-beim-neujahrsspringen",
@@ -8,34 +38,22 @@
       "source": "Sport News aus der Schweiz und International – Sport – SRF"
     },
     {
-      "title": "1. Schweizer Sieger seit 2013 – Deschwanden: Vom Rega-Helikopter zum Tournee-Triumph",
-      "link": "https://www.srf.ch/sport/mehr-sport/skispringen/1-schweizer-sieger-seit-2013-deschwanden-vom-rega-helikopter-zum-tournee-triumph",
-      "published": "Fri, 01 Jan 2027 19:35:42 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+      "title": "News aus der Super League – Ullmann verlässt GC – Mutationen auch bei St. Gallen und Vaduz",
+      "link": "https://www.srf.ch/sport/fussball/super-league/news-aus-der-super-league-ullmann-verlaesst-gc-mutationen-auch-bei-st-gallen-und-vaduz",
+      "published": "Sat, 02 Jan 2027 10:23:41 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
-      "title": "Riesenslalom Kranjska Gora – Hächler: Mit Balance und Lockerheit auch im «Riesen» zum Coup?",
-      "link": "https://www.srf.ch/sport/ski-alpin/riesenslalom-kranjska-gora-haechler-mit-balance-und-lockerheit-auch-im-riesen-zum-coup",
-      "published": "Fri, 01 Jan 2027 19:31:24 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+      "title": "Internationale Fussball-News – Rückschlag für Ronaldo und Al-Nassr",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-rueckschlag-fuer-ronaldo-und-al-nassr",
+      "published": "Sat, 02 Jan 2027 08:50:54 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
-      "title": "News aus dem Skisport – Kehrtwende: Odermatt startet doch in Kranjska Gora",
-      "link": "https://www.srf.ch/sport/ski-alpin/news-aus-dem-skisport-kehrtwende-odermatt-startet-doch-in-kranjska-gora",
-      "published": "Fri, 01 Jan 2027 15:10:45 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "Neues Jahr, neues Glück? – Der stärkste Z-Klub, Spengler-Cup-Kater und neue Seeländer",
-      "link": "https://www.srf.ch/sport/eishockey/national-league/neues-jahr-neues-glueck-der-staerkste-z-klub-spengler-cup-kater-und-neue-seelaender",
-      "published": "Fri, 01 Jan 2027 17:57:49 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
-    },
-    {
-      "title": "News aus der National League – Zug-Goalie Croce leidet an Pfeifferschem Drüsenfieber",
-      "link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/news-aus-der-national-league-zug-goalie-croce-leidet-an-pfeifferschem-druesenfieber",
-      "published": "Fri, 01 Jan 2027 17:56:59 +0100",
-      "source": "Sport News aus der Schweiz und International – Sport – SRF"
+      "title": "Fussball aus den Topligen – Okafor trifft bei Leeds-Sieg",
+      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/fussball-aus-den-topligen-okafor-trifft-bei-leeds-sieg",
+      "published": "Fri, 01 Jan 2027 22:58:24 +0100",
+      "source": "Fussball – News, Analysen & Highlights"
     },
     {
       "title": "Im Alter von 24 Jahren – Mamelodi-Sundowns-Spieler nach Trainingsunfall verstorben",
@@ -54,61 +72,43 @@
       "link": "https://www.srf.ch/sport/fussball/internationale-ligen/bewegter-31-dezember-real-doppeltes-verletzungspech-und-ein-neues-toptalent",
       "published": "Thu, 31 Dec 2026 21:27:33 +0100",
       "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "«Rey de America» – Trotz Final-Eklat: «WM-Bösewicht» Paredes Fussballer des Jahres",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/rey-de-america-trotz-final-eklat-wm-boesewicht-paredes-fussballer-des-jahres",
-      "published": "Thu, 31 Dec 2026 17:37:05 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "Johan Manzambi in aller Munde – Er entzückt nicht nur den Prinzen",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/johan-manzambi-in-aller-munde-er-entzueckt-nicht-nur-den-prinzen",
-      "published": "Thu, 31 Dec 2026 09:53:53 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
-    },
-    {
-      "title": "18. Spieltag Premier League – Aston Villa verspielt gegen Liverpool 2:0 – Ndoye verletzt sich",
-      "link": "https://www.srf.ch/sport/fussball/internationale-ligen/18-spieltag-premier-league-aston-villa-verspielt-gegen-liverpool-2-0-ndoye-verletzt-sich",
-      "published": "Wed, 30 Dec 2026 23:25:45 +0100",
-      "source": "Fussball – News, Analysen & Highlights"
     }
   ],
   "gaming": [
     {
-      "title": "28 Tage für ein Spiel: Asmongold startet Wettbewerb mit KI und 100.000 Dollar Preisgeld",
-      "link": "https://www.pcgames.de/Kuenstliche-Intelligenz-Hardware-279517/News/Asmongold-Wettbewerb-1563625/",
-      "published": "Fri, 01 Jan 2027 19:00:00 +0100",
+      "title": "Crimson Desert besser als Red Dead Redemption 2? Palworld-Macher sorgt mit Vergleich für Aufsehen",
+      "link": "https://www.pcgames.de/Crimson-Desert-Spiel-72378/News/Open-World-Palworld-Red-Dead-Redemption-Vergleich-1563643/",
+      "published": "Sat, 02 Jan 2027 12:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Epic verschenkt Payday 3 – samt zuvor kostenpflichtiger Raubzüge",
-      "link": "https://www.pcgames.de/Epic-Games-Store-Software-269112/News/Payday-3-1563624/",
-      "published": "Fri, 01 Jan 2027 18:00:00 +0100",
+      "title": "Kingdom-Come-Schöpfer sorgt für Kopfschütteln: Jetzt baut er sein eigenes KI-Rollenspiel",
+      "link": "https://www.pcgames.de/Kingdom-Come-Deliverance-2-Spiel-74644/News/Schoepfer-KI-Open-World-Kritik-1563642/",
+      "published": "Sat, 02 Jan 2027 11:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Die meistgespielten Steam-Spiele 2026: Nur eine echte Neuheit ist dabei",
-      "link": "https://www.pcgames.de/Steam-Software-69900/News/Meistgespielten-spiele-2026-1563623/",
-      "published": "Fri, 01 Jan 2027 17:00:00 +0100",
+      "title": "Steam-Jahresrückblick 2026 zeigt, wie außergewöhnlich erfolgreich Cyberpunk 2077 noch immer ist",
+      "link": "https://www.pcgames.de/Steam-Software-69900/News/Cyberpunk-2077-Steam-Best-Seller-2026-Beliebtheit-1563553/",
+      "published": "Sat, 02 Jan 2027 11:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "GTA 6 verkauft sich weiter wie verrückt – neue Zahlen zeigen das Ausmaß",
-      "link": "https://www.pcgames.de/GTA-6-Spiel-55239/News/verkaufszahlen-1563622/",
-      "published": "Fri, 01 Jan 2027 16:30:00 +0100",
+      "title": "The Legend of Zelda: Ocarina of Time: XXL-Tipps-Strecke zum Zelda-Remake und vieles mehr in der N-ZONE 01/27!",
+      "link": "https://www.pcgames.de/N-ZONE-Brands-68140/Specials/01-27-Zelda-Ocarina-of-Time-1562281/",
+      "published": "Sat, 02 Jan 2027 09:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Metro 2039: Russland geht offiziell gegen die Entwickler vor - was bedeutet das für die Spieler?",
-      "link": "https://www.pcgames.de/Metro-2039-Spiel-77526/News/Russland-gegen-entwickler-1563621/",
-      "published": "Fri, 01 Jan 2027 16:00:00 +0100",
+      "title": "Die Playstation-Hits 2027: 30 Seiten mit Infos zu God of War, Tomb Raider, Iron Man, Intergalactic: The Heretic Prophet u. v. m.",
+      "link": "https://www.pcgames.de/play5-Brands-276955/Specials/02-27-Playstation-Hits-2027-1563057/",
+      "published": "Sat, 02 Jan 2027 09:30:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     },
     {
-      "title": "Alan Wake 3? Neue Hinweise geben Fans von Remedy Hoffnung",
-      "link": "https://www.pcgames.de/Alan-Wake-Spiel-17704/News/3-teil-hoffnung-1563620/",
-      "published": "Fri, 01 Jan 2027 15:30:00 +0100",
+      "title": "Star Wars: Ahsoka entfesselt einen Krieg – und der soll erst der Anfang sein",
+      "link": "https://www.pcgames.de/Star-Wars-Brands-25101/News/Ashoka-krieg-1563542/",
+      "published": "Sat, 02 Jan 2027 08:00:00 +0100",
       "source": "PCGames: Wissen, was gespielt wird!"
     }
   ]
